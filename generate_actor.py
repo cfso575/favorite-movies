@@ -17,7 +17,7 @@ To add a new actor:
 Data schema (data/<slug>.json):
 {
   "slug": "emma-stone",
-  "person": {"name": "Emma Stone", "name_zh": "艾玛·斯通", "tmdb_id": 5062, "bio": "..."},
+  "person": {"name": "Emma Stone", "name_zh": "艾玛·斯通", "tmdb_id": 5062, "bio": "...", "profile": "https://image.tmdb.org/...jpg"},
   "lastUpdated": "2026-12-29",
   "movies": [ {title_en, year(int), role, overview, poster, backdrop, genres[], type:"movie", tmdbPath}, ... ],
   "tvShows": [ ... same shape, type:"tv" ... ]
@@ -345,7 +345,8 @@ def update_index(base_dir, actor):
         "name_zh": actor['person'].get('name_zh', actor['person']['name']),
         "tmdb_id": actor['person'].get('tmdb_id'),
         "bio": actor['person'].get('bio', ''),
-        "cover": actor['movies'][0]['poster'] if actor['movies'] else '',
+        "cover": actor['person'].get('profile') or (actor['movies'][0]['poster'] if actor['movies'] else ''),
+        "profile": actor['person'].get('profile', ''),
         "movieCount": len(actor['movies']),
         "tvCount": len(actor['tvShows']),
         "lastUpdated": actor.get('lastUpdated', '')
