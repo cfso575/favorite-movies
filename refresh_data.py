@@ -217,7 +217,7 @@ def refresh_actor(slug, actor_data):
 
         entry = {
             'year': credit['year'],
-            'title': credit['title'],
+            'title_en': credit['title'],
             'role': credit['role'],
             'type': credit['type'],
             'tmdbPath': credit['tmdbPath'],
