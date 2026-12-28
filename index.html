@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>安妮·海瑟薇作品集 | Anne Hathaway Filmography</title>
+<style>
+  :root {
+    --bg-primary: #0d0d0f;
+    --bg-secondary: #16161a;
+    --bg-card: #1c1c22;
+    --bg-card-hover: #24242c;
+    --text-primary: #e8e8ed;
+    --text-secondary: #9a9aab;
+    --text-muted: #6b6b7b;
+    --accent: #c9a84c;
+    --accent-dim: #8a7535;
+    --border: #2a2a35;
+    --radius: 12px;
+    --shadow: 0 4px 24px rgba(0,0,0,0.5);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  .header {
+    background: linear-gradient(180deg, #1a1a24 0%, var(--bg-primary) 100%);
+    padding: 60px 20px 40px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--accent), #f0d78c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 8px;
+  }
+  .header .subtitle { color: var(--text-secondary); font-size: 1.1rem; }
+  .header .stats {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .header .stat {
+    background: var(--bg-card);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border);
+  }
+  .header .stat strong { color: var(--accent); }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 20px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    backdrop-filter: blur(12px);
+  }
+  .toolbar input[type="text"] {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .toolbar input[type="text"]:focus { border-color: var(--accent); }
+  .toolbar select {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+  }
+  .toolbar .btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--accent-dim);
+    background: transparent;
+    color: var(--accent);
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .toolbar .btn:hover { background: var(--accent); color: var(--bg-primary); }
+  .section-header {
+    padding: 30px 20px 10px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .section-header h2 {
+    font-size: 1.5rem;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-header h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .card {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    cursor: pointer;
+    position: relative;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+    border-color: var(--accent-dim);
+  }
+  .card.hidden { display: none; }
+  .card-poster {
+    position: relative;
+    aspect-ratio: 2/3;
+    overflow: hidden;
+    background: #222;
+  }
+  .card-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .card:hover .card-poster img { transform: scale(1.05); }
+  .badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(0,0,0,0.7);
+    color: var(--accent);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+  }
+  .card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    display: flex;
+    align-items: flex-end;
+    padding: 16px;
+  }
+  .card:hover .card-overlay { opacity: 1; }
+  .card-info h3 { font-size: 1rem; margin-bottom: 4px; }
+  .card-info .role { color: var(--accent); font-size: 0.85rem; }
+  .card-info .year-tag { color: var(--text-secondary); font-size: 0.8rem; }
+  .card-info .overview-short { color: var(--text-muted); font-size: 0.8rem; margin-top: 6px; }
+  .card-body { padding: 12px 14px; }
+  .card-title { font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .card-meta { color: var(--text-muted); font-size: 0.8rem; }
+  .card-role { color: var(--accent-dim); font-size: 0.8rem; margin-top: 2px; }
+  .card-details {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: var(--bg-primary);
+    overflow-y: auto;
+    animation: slideUp 0.3s ease;
+  }
+  @keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  .detail-backdrop {
+    height: 40vh;
+    background-size: cover;
+    background-position: center top;
+    position: relative;
+  }
+  .detail-backdrop-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, var(--bg-primary) 0%, transparent 60%);
+  }
+  .detail-content {
+    max-width: 800px;
+    margin: -80px auto 0;
+    padding: 30px 20px 60px;
+    position: relative;
+    z-index: 1;
+  }
+  .detail-content h2 { font-size: 2rem; margin-bottom: 8px; }
+  .detail-year { color: var(--text-muted); font-weight: 400; }
+  .detail-role { color: var(--accent); font-size: 1.1rem; margin-bottom: 16px; }
+  .detail-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+  .tag {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+  }
+  .genre-tag { border-color: var(--accent-dim); color: var(--accent); }
+  .detail-overview { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: 24px; }
+  .tmdb-link {
+    display: inline-block;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid var(--accent-dim);
+    border-radius: 8px;
+    transition: all 0.2s;
+    margin-right: 12px;
+  }
+  .tmdb-link:hover { background: var(--accent); color: var(--bg-primary); }
+  .close-detail {
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+  }
+  .close-detail:hover { border-color: var(--accent); }
+  .add-actor {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .add-actor h3 { margin-bottom: 16px; color: var(--accent); }
+  .add-actor .input-group { display: flex; gap: 10px; margin-bottom: 12px; }
+  .add-actor input {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-size: 1rem;
+    outline: none;
+  }
+  .add-actor input:focus { border-color: var(--accent); }
+  .add-actor button {
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: var(--bg-primary);
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: opacity 0.2s;
+  }
+  .add-actor button:hover { opacity: 0.85; }
+  .add-actor .hint { color: var(--text-muted); font-size: 0.85rem; }
+  .add-actor .result {
+    margin-top: 16px;
+    padding: 12px;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    display: none;
+    text-align: left;
+  }
+  .add-actor .result.show { display: block; }
+  .footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+  }
+  @media (max-width: 768px) {
+    .header h1 { font-size: 1.8rem; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; padding: 12px; }
+    .toolbar { padding: 12px; }
+    .toolbar input[type="text"] { min-width: 120px; }
+    .detail-content h2 { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <h1>安妮·海瑟薇</h1>
+  <p class="subtitle">Anne Hathaway · 完整作品集</p>
+  <div class="stats">
+    <span class="stat"><strong>46</strong> 部电影</span>
+    <span class="stat"><strong>4</strong> 部电视剧</span>
+    <span class="stat">更新于 <strong>2026-12-29</strong></span>
+  </div>
+</header>
+
+<div class="toolbar">
+  <input type="text" id="searchInput" placeholder="🔍 搜索片名、角色..." oninput="filterCards()">
+  <select id="yearFilter" onchange="filterCards()">
+    <option value="">全部年份</option>
+    <option value="2026">2026</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2002">2002</option><option value="2001">2001</option><option value="1999">1999</option>
+  </select>
+  <select id="genreFilter" onchange="filterCards()">
+    <option value="">全部类型</option>
+    <option value="Action">动作</option><option value="Adventure">冒险</option><option value="Animation">动画</option><option value="Comedy">喜剧</option><option value="Crime">犯罪</option><option value="Documentary">纪录片</option><option value="Drama">剧情</option><option value="Family">家庭</option><option value="Fantasy">奇幻</option><option value="History">历史</option><option value="Music">音乐</option><option value="Mystery">悬疑</option><option value="Romance">爱情</option><option value="Sci-Fi & Fantasy">Sci-Fi & Fantasy</option><option value="Science Fiction">科幻</option><option value="Thriller">惊悚</option>
+  </select>
+  <select id="typeFilter" onchange="filterCards()">
+    <option value="">全部作品</option>
+    <option value="movie">仅电影</option>
+    <option value="tv">仅电视剧</option>
+  </select>
+  <button class="btn" onclick="resetFilters()">重置</button>
+  <button class="btn" onclick="refreshData()">🔄 刷新最新影片</button>
+</div>
+
+<div class="section-header">
+  <h2>🎬 电影作品</h2>
+</div>
+<div class="grid" id="movieGrid">
+
+    <div class="card" data-type="movie" data-year="2026" data-genres="Mystery,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg" alt="Verity" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Verity</h3>
+            <p class="role">饰 Verity Crawford</p>
+            <p class="year-tag">2026</p>
+            <p class="overview-short">Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autob...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Verity</h3>
+        <p class="card-meta">2026 · 悬疑, 惊悚</p>
+        <p class="card-role">饰 Verity Crawford</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Verity <span class="detail-year">(2026)</span></h2>
+          <p class="detail-role">饰 <strong>Verity Crawford</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">悬疑</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.</p>
+          <a href="https://www.themoviedb.org/movie/1283515-verity" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2026" data-genres="Science Fiction,Mystery,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg" alt="The End of Oak Street" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The End of Oak Street</h3>
+            <p class="role">饰 Denise Platt</p>
+            <p class="year-tag">2026</p>
+            <p class="overview-short">After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to s...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The End of Oak Street</h3>
+        <p class="card-meta">2026 · 科幻, 悬疑, 惊悚</p>
+        <p class="card-role">饰 Denise Platt</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The End of Oak Street <span class="detail-year">(2026)</span></h2>
+          <p class="detail-role">饰 <strong>Denise Platt</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">科幻</span><span class="tag genre-tag">悬疑</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.</p>
+          <a href="https://www.themoviedb.org/movie/1101383-the-end-of-oak-street" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2026" data-genres="Adventure,Action,Fantasy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" alt="The Odyssey" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Odyssey</h3>
+            <p class="role">饰 Penelope</p>
+            <p class="year-tag">2026</p>
+            <p class="overview-short">Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Tr...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Odyssey</h3>
+        <p class="card-meta">2026 · 冒险, 动作, 奇幻</p>
+        <p class="card-role">饰 Penelope</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Odyssey <span class="detail-year">(2026)</span></h2>
+          <p class="detail-role">饰 <strong>Penelope</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">冒险</span><span class="tag genre-tag">动作</span><span class="tag genre-tag">奇幻</span>
+          </div>
+          <p class="detail-overview">Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.</p>
+          <a href="https://www.themoviedb.org/movie/1368337-the-odyssey" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2026" data-genres="Comedy,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg" alt="The Devil Wears Prada 2" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Devil Wears Prada 2</h3>
+            <p class="role">饰 Andy</p>
+            <p class="year-tag">2026</p>
+            <p class="overview-short">Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's positi...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Devil Wears Prada 2</h3>
+        <p class="card-meta">2026 · 喜剧, 剧情</p>
+        <p class="card-role">饰 Andy</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Devil Wears Prada 2 <span class="detail-year">(2026)</span></h2>
+          <p class="detail-role">饰 <strong>Andy</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.</p>
+          <a href="https://www.themoviedb.org/movie/1314481-the-devil-wears-prada-2" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2026" data-genres="Music,Thriller,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg" alt="Mother Mary" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Mother Mary</h3>
+            <p class="role">饰 Mother Mary</p>
+            <p class="year-tag">2026</p>
+            <p class="overview-short">Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Mother Mary</h3>
+        <p class="card-meta">2026 · 音乐, 惊悚, 剧情</p>
+        <p class="card-role">饰 Mother Mary</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/uVcsN3yoHh7ZcJ6ecj1FJfv7dLa.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Mother Mary <span class="detail-year">(2026)</span></h2>
+          <p class="detail-role">饰 <strong>Mother Mary</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">音乐</span><span class="tag genre-tag">惊悚</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance.</p>
+          <a href="https://www.themoviedb.org/movie/1102883-mother-mary" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2024" data-genres="Comedy,Romance,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/Y5P4Q3q8nrruZ9aD3wXeJS2Plg.jpg" alt="The Idea of You" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Idea of You</h3>
+            <p class="role">饰 Solène</p>
+            <p class="year-tag">2024</p>
+            <p class="overview-short">40-year-old single mom Solène begins an unexpected romance with 24-year-old Hayes Campbell, the lead...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Idea of You</h3>
+        <p class="card-meta">2024 · 喜剧, 爱情, 剧情</p>
+        <p class="card-role">饰 Solène</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/Y5P4Q3q8nrruZ9aD3wXeJS2Plg.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Idea of You <span class="detail-year">(2024)</span></h2>
+          <p class="detail-role">饰 <strong>Solène</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">爱情</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">40-year-old single mom Solène begins an unexpected romance with 24-year-old Hayes Campbell, the lead singer of August Moon, the hottest boy band on the planet. As they begin a whirlwind romance, it isn't long before Hayes' superstar status poses unavoidable challenges to their relationship, and Solène soon discovers that life in the glare of his spotlight might be more than she bargained for.</p>
+          <a href="https://www.themoviedb.org/movie/843527-the-idea-of-you" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2024" data-genres="Thriller,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/6EtPToJlGpjyuIxkIoztnBXYFgJ.jpg" alt="Mothers' Instinct" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Mothers' Instinct</h3>
+            <p class="role">饰 Céline</p>
+            <p class="year-tag">2024</p>
+            <p class="overview-short">Housewives Alice and Celine are best friends and neighbours who seem to have it all. However, when a...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Mothers' Instinct</h3>
+        <p class="card-meta">2024 · 惊悚, 剧情</p>
+        <p class="card-role">饰 Céline</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/6EtPToJlGpjyuIxkIoztnBXYFgJ.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Mothers' Instinct <span class="detail-year">(2024)</span></h2>
+          <p class="detail-role">饰 <strong>Céline</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">惊悚</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Housewives Alice and Celine are best friends and neighbours who seem to have it all. However, when a tragic accident shatters the harmony of their lives, guilt, suspicion and paranoia begin to unravel their sisterly bond.</p>
+          <a href="https://www.themoviedb.org/movie/758679-mothers-instinct" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2023" data-genres="Thriller,Crime">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/mlYBMEDysGlEcui19a00XMSs4V1.jpg" alt="Eileen" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Eileen</h3>
+            <p class="role">饰 Rebecca</p>
+            <p class="year-tag">2023</p>
+            <p class="overview-short">During a bitter 1964 Massachusetts winter, young secretary Eileen becomes enchanted by Rebecca, the ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Eileen</h3>
+        <p class="card-meta">2023 · 惊悚, 犯罪</p>
+        <p class="card-role">饰 Rebecca</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/mlYBMEDysGlEcui19a00XMSs4V1.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Eileen <span class="detail-year">(2023)</span></h2>
+          <p class="detail-role">饰 <strong>Rebecca</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">惊悚</span><span class="tag genre-tag">犯罪</span>
+          </div>
+          <p class="detail-overview">During a bitter 1964 Massachusetts winter, young secretary Eileen becomes enchanted by Rebecca, the glamorous new counselor at the prison where she works. Their budding friendship takes a twisted turn when Rebecca reveals a dark secret — throwing Eileen onto a sinister path.</p>
+          <a href="https://www.themoviedb.org/movie/664341-eileen" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2023" data-genres="Romance,Comedy,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/2lG18RqCK8qTk7R5jA1L7ZRMWXu.jpg" alt="She Came to Me" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>She Came to Me</h3>
+            <p class="role">饰 Patricia Jessup-Lauddem</p>
+            <p class="year-tag">2023</p>
+            <p class="overview-short">Composer Steven Lauddem is plagued by a creative block which leaves him unable to finish the score f...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">She Came to Me</h3>
+        <p class="card-meta">2023 · 爱情, 喜剧, 剧情</p>
+        <p class="card-role">饰 Patricia Jessup-Lauddem</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/2lG18RqCK8qTk7R5jA1L7ZRMWXu.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>She Came to Me <span class="detail-year">(2023)</span></h2>
+          <p class="detail-role">饰 <strong>Patricia Jessup-Lauddem</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">爱情</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Composer Steven Lauddem is plagued by a creative block which leaves him unable to finish the score for his big comeback opera. When his former therapist-turned-wife Patricia suggests he rekindle his creativity by getting lost in the city, Steven sets out in search of inspiration. His epiphany comes after he meets a spirited woman named Katrina and discovers his life has much more potential than he bargained for, or ever could have imagined.</p>
+          <a href="https://www.themoviedb.org/movie/503417-she-came-to-me" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2022" data-genres="Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/wMK717aDWhboXOiVbZ9sLBqLmKh.jpg" alt="Armageddon Time" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Armageddon Time</h3>
+            <p class="role">饰 Esther Graff</p>
+            <p class="year-tag">2022</p>
+            <p class="overview-short">In 1980, Queens, New York, a young Jewish boy befriends a rebellious African-American classmate to t...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Armageddon Time</h3>
+        <p class="card-meta">2022 · 剧情</p>
+        <p class="card-role">饰 Esther Graff</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/wMK717aDWhboXOiVbZ9sLBqLmKh.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Armageddon Time <span class="detail-year">(2022)</span></h2>
+          <p class="detail-role">饰 <strong>Esther Graff</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">In 1980, Queens, New York, a young Jewish boy befriends a rebellious African-American classmate to the disapproval of his privileged family and begins to reckon with growing up in a world of inequality and prejudice.</p>
+          <a href="https://www.themoviedb.org/movie/615952-armageddon-time" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2021" data-genres="Comedy,Crime,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/svHelD0Hb3TXPAQoPsoBwdDMTvf.jpg" alt="Locked Down" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Locked Down</h3>
+            <p class="role">饰 Linda</p>
+            <p class="year-tag">2021</p>
+            <p class="overview-short">During a COVID-19 lockdown, sparring couple Linda and Paxton call a truce to attempt a high-risk jew...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Locked Down</h3>
+        <p class="card-meta">2021 · 喜剧, 犯罪, 爱情</p>
+        <p class="card-role">饰 Linda</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/svHelD0Hb3TXPAQoPsoBwdDMTvf.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Locked Down <span class="detail-year">(2021)</span></h2>
+          <p class="detail-role">饰 <strong>Linda</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">犯罪</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">During a COVID-19 lockdown, sparring couple Linda and Paxton call a truce to attempt a high-risk jewellery heist at one of the world's most exclusive department stores, Harrods.</p>
+          <a href="https://www.themoviedb.org/movie/741228-locked-down" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2020" data-genres="Comedy,Fantasy,Family">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg" alt="Roald Dahl's The Witches" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Roald Dahl's The Witches</h3>
+            <p class="role">饰 Grand High Witch</p>
+            <p class="year-tag">2020</p>
+            <p class="overview-short">In late 1967, a young orphaned boy goes to live with his loving grandma in the rural Alabama town of...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Roald Dahl's The Witches</h3>
+        <p class="card-meta">2020 · 喜剧, 奇幻, 家庭</p>
+        <p class="card-role">饰 Grand High Witch</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Roald Dahl's The Witches <span class="detail-year">(2020)</span></h2>
+          <p class="detail-role">饰 <strong>Grand High Witch</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">奇幻</span><span class="tag genre-tag">家庭</span>
+          </div>
+          <p class="detail-overview">In late 1967, a young orphaned boy goes to live with his loving grandma in the rural Alabama town of Demopolis. As the boy and his grandmother encounter some deceptively glamorous but thoroughly diabolical witches, she wisely whisks him away to a seaside resort. Regrettably, they arrive at precisely the same time that the world's Grand High Witch has gathered.</p>
+          <a href="https://www.themoviedb.org/movie/531219-roald-dahl-s-the-witches" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2020" data-genres="Drama,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/4mDbGqi8mloDdxkviq13SKCfuFH.jpg" alt="The Last Thing He Wanted" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Last Thing He Wanted</h3>
+            <p class="role">饰 Elena McMahon</p>
+            <p class="year-tag">2020</p>
+            <p class="overview-short">At the turning point of the Iran-Contra affair, Elena McMahon, a fearless investigative journalist c...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Last Thing He Wanted</h3>
+        <p class="card-meta">2020 · 剧情, 惊悚</p>
+        <p class="card-role">饰 Elena McMahon</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/4mDbGqi8mloDdxkviq13SKCfuFH.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Last Thing He Wanted <span class="detail-year">(2020)</span></h2>
+          <p class="detail-role">饰 <strong>Elena McMahon</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">At the turning point of the Iran-Contra affair, Elena McMahon, a fearless investigative journalist covering the 1984 US presidential campaign, puts herself in danger when she abandons her assigned task in order to fulfill the last wish of her ailing father, a mysterious man whose past activities she barely knows.</p>
+          <a href="https://www.themoviedb.org/movie/505225-the-last-thing-he-wanted" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2019" data-genres="Drama,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/bzvzaHqKBSuGIIWhinTQPHvT0zf.jpg" alt="Dark Waters" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Dark Waters</h3>
+            <p class="role">饰 Sarah Bilott</p>
+            <p class="year-tag">2019</p>
+            <p class="overview-short">A tenacious attorney uncovers a dark secret that connects a growing number of unexplained deaths to ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Dark Waters</h3>
+        <p class="card-meta">2019 · 剧情, 惊悚</p>
+        <p class="card-role">饰 Sarah Bilott</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/bzvzaHqKBSuGIIWhinTQPHvT0zf.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Dark Waters <span class="detail-year">(2019)</span></h2>
+          <p class="detail-role">饰 <strong>Sarah Bilott</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">A tenacious attorney uncovers a dark secret that connects a growing number of unexplained deaths to one of the world's largest corporations. In the process, he risks everything — his future, his family, and his own life — to expose the truth.</p>
+          <a href="https://www.themoviedb.org/movie/552178-dark-waters" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2019" data-genres="Comedy,Crime">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/qZniBGQRESLIfxw6GeZLZ2G1osa.jpg" alt="The Hustle" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Hustle</h3>
+            <p class="role">饰 Josephine Chesterfield</p>
+            <p class="year-tag">2019</p>
+            <p class="overview-short">Two female scam artists, one low rent and the other high class, compete to swindle a naïve tech prod...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Hustle</h3>
+        <p class="card-meta">2019 · 喜剧, 犯罪</p>
+        <p class="card-role">饰 Josephine Chesterfield</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/qZniBGQRESLIfxw6GeZLZ2G1osa.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Hustle <span class="detail-year">(2019)</span></h2>
+          <p class="detail-role">饰 <strong>Josephine Chesterfield</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">犯罪</span>
+          </div>
+          <p class="detail-overview">Two female scam artists, one low rent and the other high class, compete to swindle a naïve tech prodigy out of his fortune. A remake of the 1988 comedy "Dirty Rotten Scoundrels."</p>
+          <a href="https://www.themoviedb.org/movie/449562-the-hustle" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2019" data-genres="Thriller,Mystery,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/hgWAcic93phg4DOuQ8NrsgQWiqu.jpg" alt="Serenity" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Serenity</h3>
+            <p class="role">饰 Karen Zariakas</p>
+            <p class="year-tag">2019</p>
+            <p class="overview-short">The quiet life of Baker Dill, a fishing boat captain who lives on the isolated Plymouth Island, wher...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Serenity</h3>
+        <p class="card-meta">2019 · 惊悚, 悬疑, 剧情</p>
+        <p class="card-role">饰 Karen Zariakas</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/hgWAcic93phg4DOuQ8NrsgQWiqu.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Serenity <span class="detail-year">(2019)</span></h2>
+          <p class="detail-role">饰 <strong>Karen Zariakas</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">惊悚</span><span class="tag genre-tag">悬疑</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">The quiet life of Baker Dill, a fishing boat captain who lives on the isolated Plymouth Island, where he spends his days obsessed with capturing an elusive tuna while fighting his personal demons, is interrupted when someone from his past comes to him searching for help.</p>
+          <a href="https://www.themoviedb.org/movie/452832-serenity" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2018" data-genres="Crime,Comedy,Action">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/MvYpKlpFukTivnlBhizGbkAe3v.jpg" alt="Ocean's Eight" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Ocean's Eight</h3>
+            <p class="role">饰 Daphne Kluger</p>
+            <p class="year-tag">2018</p>
+            <p class="overview-short">Debbie Ocean, a criminal mastermind, gathers a crew of female thieves to pull off the heist of the c...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Ocean's Eight</h3>
+        <p class="card-meta">2018 · 犯罪, 喜剧, 动作</p>
+        <p class="card-role">饰 Daphne Kluger</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/MvYpKlpFukTivnlBhizGbkAe3v.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Ocean's Eight <span class="detail-year">(2018)</span></h2>
+          <p class="detail-role">饰 <strong>Daphne Kluger</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">犯罪</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">动作</span>
+          </div>
+          <p class="detail-overview">Debbie Ocean, a criminal mastermind, gathers a crew of female thieves to pull off the heist of the century at New York's annual Met Gala.</p>
+          <a href="https://www.themoviedb.org/movie/402900-ocean-s-eight" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2017" data-genres="Drama,Fantasy,Science Fiction">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/4VOyofBd1pexblxtDZYtYIk7NI4.jpg" alt="Colossal" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Colossal</h3>
+            <p class="role">饰 Gloria</p>
+            <p class="year-tag">2017</p>
+            <p class="overview-short">A woman discovers that severe catastrophic events are somehow connected to the mental breakdown from...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Colossal</h3>
+        <p class="card-meta">2017 · 剧情, 奇幻, 科幻</p>
+        <p class="card-role">饰 Gloria</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/4VOyofBd1pexblxtDZYtYIk7NI4.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Colossal <span class="detail-year">(2017)</span></h2>
+          <p class="detail-role">饰 <strong>Gloria</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">奇幻</span><span class="tag genre-tag">科幻</span>
+          </div>
+          <p class="detail-overview">A woman discovers that severe catastrophic events are somehow connected to the mental breakdown from which she's suffering.</p>
+          <a href="https://www.themoviedb.org/movie/339967-colossal" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2016" data-genres="Adventure,Family,Fantasy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/kbGamUkYfgKIYIrU8kW5oc0NatZ.jpg" alt="Alice Through the Looking Glass" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Alice Through the Looking Glass</h3>
+            <p class="role">饰 Mirana / White Queen</p>
+            <p class="year-tag">2016</p>
+            <p class="overview-short">Alice Kingsleigh returns to Underland and faces a new adventure in saving the Mad Hatter....</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Alice Through the Looking Glass</h3>
+        <p class="card-meta">2016 · 冒险, 家庭, 奇幻</p>
+        <p class="card-role">饰 Mirana / White Queen</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/kbGamUkYfgKIYIrU8kW5oc0NatZ.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Alice Through the Looking Glass <span class="detail-year">(2016)</span></h2>
+          <p class="detail-role">饰 <strong>Mirana / White Queen</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">冒险</span><span class="tag genre-tag">家庭</span><span class="tag genre-tag">奇幻</span>
+          </div>
+          <p class="detail-overview">Alice Kingsleigh returns to Underland and faces a new adventure in saving the Mad Hatter.</p>
+          <a href="https://www.themoviedb.org/movie/241259-alice-through-the-looking-glass" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2015" data-genres="Comedy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg" alt="The Intern" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Intern</h3>
+            <p class="role">饰 Jules Ostin</p>
+            <p class="year-tag">2015</p>
+            <p class="overview-short">70-year-old widower Ben Whittaker has discovered that retirement isn't all it's cracked up to be. Se...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Intern</h3>
+        <p class="card-meta">2015 · 喜剧</p>
+        <p class="card-role">饰 Jules Ostin</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Intern <span class="detail-year">(2015)</span></h2>
+          <p class="detail-role">饰 <strong>Jules Ostin</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span>
+          </div>
+          <p class="detail-overview">70-year-old widower Ben Whittaker has discovered that retirement isn't all it's cracked up to be. Seizing an opportunity to get back in the game, he becomes a senior intern at an online fashion site, founded and run by Jules Ostin.</p>
+          <a href="https://www.themoviedb.org/movie/257211-the-intern" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2014" data-genres="Adventure,Drama,Science Fiction">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg" alt="Interstellar" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Interstellar</h3>
+            <p class="role">饰 Brand</p>
+            <p class="year-tag">2014</p>
+            <p class="overview-short">The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the li...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Interstellar</h3>
+        <p class="card-meta">2014 · 冒险, 剧情, 科幻</p>
+        <p class="card-role">饰 Brand</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Interstellar <span class="detail-year">(2014)</span></h2>
+          <p class="detail-role">饰 <strong>Brand</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">冒险</span><span class="tag genre-tag">剧情</span><span class="tag genre-tag">科幻</span>
+          </div>
+          <p class="detail-overview">The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.</p>
+          <a href="https://www.themoviedb.org/movie/157336-interstellar" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2014" data-genres="Comedy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/jIIBgSH7XE5Ns4fVcIQfb1B0cUi.jpg" alt="Don Peyote" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Don Peyote</h3>
+            <p class="role">饰 Dream Agent</p>
+            <p class="year-tag">2014</p>
+            <p class="overview-short">An ordinary guy delves deep into counterculture, conspiracy theories and the like as he tries to dis...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Don Peyote</h3>
+        <p class="card-meta">2014 · 喜剧</p>
+        <p class="card-role">饰 Dream Agent</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/jIIBgSH7XE5Ns4fVcIQfb1B0cUi.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Don Peyote <span class="detail-year">(2014)</span></h2>
+          <p class="detail-role">饰 <strong>Dream Agent</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span>
+          </div>
+          <p class="detail-overview">An ordinary guy delves deep into counterculture, conspiracy theories and the like as he tries to discern the structure of society.</p>
+          <a href="https://www.themoviedb.org/movie/249169-don-peyote" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2014" data-genres="Animation,Adventure,Comedy,Family">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg" alt="Rio 2" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Rio 2</h3>
+            <p class="role">饰 Jewel (voice)</p>
+            <p class="year-tag">2014</p>
+            <p class="overview-short">It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeir...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Rio 2</h3>
+        <p class="card-meta">2014 · 动画, 冒险, 喜剧, 家庭</p>
+        <p class="card-role">饰 Jewel (voice)</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Rio 2 <span class="detail-year">(2014)</span></h2>
+          <p class="detail-role">饰 <strong>Jewel (voice)</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">动画</span><span class="tag genre-tag">冒险</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">家庭</span>
+          </div>
+          <p class="detail-overview">It's a jungle out there for Blu, Jewel and their three kids after they're hurtled from Rio de Janeiro to the wilds of the Amazon. As Blu tries to fit in, he goes beak-to-beak with the vengeful Nigel, and meets the most fearsome adversary of all: his father-in-law.</p>
+          <a href="https://www.themoviedb.org/movie/172385-rio-2" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2014" data-genres="Romance,Music,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/sY4CD3Wj4OIdiVCrU4qOJMxOzVg.jpg" alt="Song One" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Song One</h3>
+            <p class="role">饰 Franny Ellis</p>
+            <p class="year-tag">2014</p>
+            <p class="overview-short">Estranged from her family, Franny returns home when an accident leaves her brother comatose. Retraci...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Song One</h3>
+        <p class="card-meta">2014 · 爱情, 音乐, 剧情</p>
+        <p class="card-role">饰 Franny Ellis</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/sY4CD3Wj4OIdiVCrU4qOJMxOzVg.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Song One <span class="detail-year">(2014)</span></h2>
+          <p class="detail-role">饰 <strong>Franny Ellis</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">爱情</span><span class="tag genre-tag">音乐</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Estranged from her family, Franny returns home when an accident leaves her brother comatose. Retracing his life as an aspiring musician, she tracks down his favorite musician, James Forester. Against the backdrop of Brooklyn’s music scene, Franny and James develop an unexpected relationship and face the realities of their lives.</p>
+          <a href="https://www.themoviedb.org/movie/244783-song-one" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2013" data-genres="Romance,Comedy,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/uh8bwvgGXeUKzdL4oSul9zxyTcd.jpg" alt="Don Jon" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Don Jon</h3>
+            <p class="role">饰 Emily Lombardo</p>
+            <p class="year-tag">2013</p>
+            <p class="overview-short">A New Jersey guy dedicated to his family, friends, and church, develops unrealistic expectations fro...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Don Jon</h3>
+        <p class="card-meta">2013 · 爱情, 喜剧, 剧情</p>
+        <p class="card-role">饰 Emily Lombardo</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/uh8bwvgGXeUKzdL4oSul9zxyTcd.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Don Jon <span class="detail-year">(2013)</span></h2>
+          <p class="detail-role">饰 <strong>Emily Lombardo</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">爱情</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">A New Jersey guy dedicated to his family, friends, and church, develops unrealistic expectations from watching porn and works to find happiness and intimacy with his potential true love.</p>
+          <a href="https://www.themoviedb.org/movie/138697-don-jon" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2012" data-genres="History,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/6CuzBs2Lb8At7qQr64mLXg2RYRb.jpg" alt="Les Misérables" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Les Misérables</h3>
+            <p class="role">饰 Fantine</p>
+            <p class="year-tag">2012</p>
+            <p class="overview-short">An adaptation of the successful stage musical based on Victor Hugo's classic novel set in 19th-centu...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Les Misérables</h3>
+        <p class="card-meta">2012 · 历史, 剧情</p>
+        <p class="card-role">饰 Fantine</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/6CuzBs2Lb8At7qQr64mLXg2RYRb.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Les Misérables <span class="detail-year">(2012)</span></h2>
+          <p class="detail-role">饰 <strong>Fantine</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">历史</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">An adaptation of the successful stage musical based on Victor Hugo's classic novel set in 19th-century France. Jean Valjean, a man imprisoned for stealing bread, must flee a relentless policeman named Javert. The pursuit consumes both men's lives, and soon Valjean finds himself in the midst of the student revolutions in France.</p>
+          <a href="https://www.themoviedb.org/movie/82695-les-miserables" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2012" data-genres="Action,Crime,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg" alt="The Dark Knight Rises" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Dark Knight Rises</h3>
+            <p class="role">饰 Selina</p>
+            <p class="year-tag">2012</p>
+            <p class="overview-short">Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crime...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Dark Knight Rises</h3>
+        <p class="card-meta">2012 · 动作, 犯罪, 惊悚</p>
+        <p class="card-role">饰 Selina</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Dark Knight Rises <span class="detail-year">(2012)</span></h2>
+          <p class="detail-role">饰 <strong>Selina</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">动作</span><span class="tag genre-tag">犯罪</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.</p>
+          <a href="https://www.themoviedb.org/movie/49026-the-dark-knight-rises" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2011" data-genres="Animation,Adventure,Comedy,Family">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg" alt="Rio" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Rio</h3>
+            <p class="role">饰 Jewel (voice)</p>
+            <p class="year-tag">2011</p>
+            <p class="overview-short">Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Rio</h3>
+        <p class="card-meta">2011 · 动画, 冒险, 喜剧, 家庭</p>
+        <p class="card-role">饰 Jewel (voice)</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Rio <span class="detail-year">(2011)</span></h2>
+          <p class="detail-role">饰 <strong>Jewel (voice)</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">动画</span><span class="tag genre-tag">冒险</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">家庭</span>
+          </div>
+          <p class="detail-overview">Captured by smugglers when he was just a hatchling, a macaw named Blu never learned to fly and lives a happily domesticated life in Minnesota with his human friend, Linda. Blu is thought to be the last of his kind, but when word comes that Jewel, a lone female, lives in Rio de Janeiro, Blu and Linda go to meet her. Animal smugglers kidnap Blu and Jewel, but the pair soon escape and begin a perilous adventure back to freedom -- and Linda.</p>
+          <a href="https://www.themoviedb.org/movie/46195-rio" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2011" data-genres="Drama,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/n9jMwSg4IavdD8wqdYnyW5w3Mvp.jpg" alt="One Day" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>One Day</h3>
+            <p class="role">饰 Emma Morley</p>
+            <p class="year-tag">2011</p>
+            <p class="overview-short">After spending the night together on the eve of their college graduation, Dexter and Emma are shown ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">One Day</h3>
+        <p class="card-meta">2011 · 剧情, 爱情</p>
+        <p class="card-role">饰 Emma Morley</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/n9jMwSg4IavdD8wqdYnyW5w3Mvp.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>One Day <span class="detail-year">(2011)</span></h2>
+          <p class="detail-role">饰 <strong>Emma Morley</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">After spending the night together on the eve of their college graduation, Dexter and Emma are shown each year on the same date to see where they are in their lives. They are sometimes together, and sometimes not.</p>
+          <a href="https://www.themoviedb.org/movie/51828-one-day" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2010" data-genres="Drama,Comedy,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/wZLM2uKJRYNchLmiCIjosX0rXy8.jpg" alt="Love & Other Drugs" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Love & Other Drugs</h3>
+            <p class="role">饰 Maggie Murdock</p>
+            <p class="year-tag">2010</p>
+            <p class="overview-short">Maggie is an alluring free spirit who won't let anyone – or anything – tie her down. But she meets h...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Love & Other Drugs</h3>
+        <p class="card-meta">2010 · 剧情, 喜剧, 爱情</p>
+        <p class="card-role">饰 Maggie Murdock</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/wZLM2uKJRYNchLmiCIjosX0rXy8.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Love & Other Drugs <span class="detail-year">(2010)</span></h2>
+          <p class="detail-role">饰 <strong>Maggie Murdock</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">Maggie is an alluring free spirit who won't let anyone – or anything – tie her down. But she meets her match in Jamie, whose relentless and nearly infallible charm serves him well with the ladies and the cutthroat world of pharmaceutical sales. Maggie and Jamie's evolving relationship takes them both by surprise, as they find themselves under the influence of the ultimate drug: love.</p>
+          <a href="https://www.themoviedb.org/movie/43347-love-other-drugs" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2010" data-genres="Family,Fantasy,Adventure">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/o0kre9wRCZz3jjSjaru7QU0UtFz.jpg" alt="Alice in Wonderland" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Alice in Wonderland</h3>
+            <p class="role">饰 Mirana / White Queen</p>
+            <p class="year-tag">2010</p>
+            <p class="overview-short">Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Alice in Wonderland</h3>
+        <p class="card-meta">2010 · 家庭, 奇幻, 冒险</p>
+        <p class="card-role">饰 Mirana / White Queen</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/o0kre9wRCZz3jjSjaru7QU0UtFz.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Alice in Wonderland <span class="detail-year">(2010)</span></h2>
+          <p class="detail-role">饰 <strong>Mirana / White Queen</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">家庭</span><span class="tag genre-tag">奇幻</span><span class="tag genre-tag">冒险</span>
+          </div>
+          <p class="detail-overview">Alice, now 19 years old, returns to the whimsical world she first entered as a child and embarks on a journey to discover her true destiny.</p>
+          <a href="https://www.themoviedb.org/movie/12155-alice-in-wonderland" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2010" data-genres="Comedy,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/qOTcfD2DdnOTmhH0r1TOE09VvNh.jpg" alt="Valentine's Day" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Valentine's Day</h3>
+            <p class="role">饰 Liz</p>
+            <p class="year-tag">2010</p>
+            <p class="overview-short">Intertwining couples and singles in Los Angeles break-up and make-up based on the pressures and expe...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Valentine's Day</h3>
+        <p class="card-meta">2010 · 喜剧, 爱情</p>
+        <p class="card-role">饰 Liz</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/qOTcfD2DdnOTmhH0r1TOE09VvNh.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Valentine's Day <span class="detail-year">(2010)</span></h2>
+          <p class="detail-role">饰 <strong>Liz</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">Intertwining couples and singles in Los Angeles break-up and make-up based on the pressures and expectations of Valentine's Day.</p>
+          <a href="https://www.themoviedb.org/movie/32856-valentine-s-day" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2009" data-genres="Comedy,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/eyXT8tmUoyHrg7YX1UVjmecHCWP.jpg" alt="Bride Wars" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Bride Wars</h3>
+            <p class="role">饰 Emma</p>
+            <p class="year-tag">2009</p>
+            <p class="overview-short">Best friends Liv and Emma become rivals when their respective weddings are accidentally booked for t...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Bride Wars</h3>
+        <p class="card-meta">2009 · 喜剧, 爱情</p>
+        <p class="card-role">饰 Emma</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/eyXT8tmUoyHrg7YX1UVjmecHCWP.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Bride Wars <span class="detail-year">(2009)</span></h2>
+          <p class="detail-role">饰 <strong>Emma</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">Best friends Liv and Emma become rivals when their respective weddings are accidentally booked for the same day.</p>
+          <a href="https://www.themoviedb.org/movie/10521-bride-wars" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2008" data-genres="Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/bumaq3lqe4YSsq6LlYoge7e9ABk.jpg" alt="Rachel Getting Married" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Rachel Getting Married</h3>
+            <p class="role">饰 Kym Buchman</p>
+            <p class="year-tag">2008</p>
+            <p class="overview-short">A young woman who has been in and out from rehab for the past 10 years returns home for the weekend ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Rachel Getting Married</h3>
+        <p class="card-meta">2008 · 剧情</p>
+        <p class="card-role">饰 Kym Buchman</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/bumaq3lqe4YSsq6LlYoge7e9ABk.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Rachel Getting Married <span class="detail-year">(2008)</span></h2>
+          <p class="detail-role">饰 <strong>Kym Buchman</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">A young woman who has been in and out from rehab for the past 10 years returns home for the weekend for her sister's wedding.</p>
+          <a href="https://www.themoviedb.org/movie/14976-rachel-getting-married" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2008" data-genres="Drama,Mystery,Thriller,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/gt7nwosQg6hfQXBcrNkiJPB45qe.jpg" alt="Passengers" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Passengers</h3>
+            <p class="role">饰 Claire</p>
+            <p class="year-tag">2008</p>
+            <p class="overview-short">After a plane crash, a young therapist, Claire, is assigned by her mentor to counsel the flight's fi...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Passengers</h3>
+        <p class="card-meta">2008 · 剧情, 悬疑, 惊悚, 爱情</p>
+        <p class="card-role">饰 Claire</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/gt7nwosQg6hfQXBcrNkiJPB45qe.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Passengers <span class="detail-year">(2008)</span></h2>
+          <p class="detail-role">饰 <strong>Claire</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">悬疑</span><span class="tag genre-tag">惊悚</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">After a plane crash, a young therapist, Claire, is assigned by her mentor to counsel the flight's five survivors. When they share their recollections of the incident -- which some say include an explosion that the airline claims never happened -- Claire is intrigued by Eric, the most secretive of the passengers.</p>
+          <a href="https://www.themoviedb.org/movie/13944-passengers" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2008" data-genres="Action,Comedy,Thriller">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/sZUjbtUS8qxXp4mj90evnqPJqX7.jpg" alt="Get Smart" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Get Smart</h3>
+            <p class="role">饰 Agent 99</p>
+            <p class="year-tag">2008</p>
+            <p class="overview-short">When members of the nefarious crime syndicate KAOS attack the U.S. spy agency Control and the identi...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Get Smart</h3>
+        <p class="card-meta">2008 · 动作, 喜剧, 惊悚</p>
+        <p class="card-role">饰 Agent 99</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/sZUjbtUS8qxXp4mj90evnqPJqX7.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Get Smart <span class="detail-year">(2008)</span></h2>
+          <p class="detail-role">饰 <strong>Agent 99</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">动作</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">惊悚</span>
+          </div>
+          <p class="detail-overview">When members of the nefarious crime syndicate KAOS attack the U.S. spy agency Control and the identities of secret agents are compromised, the Chief has to promote hapless but eager analyst Maxwell Smart to field agent. He is partnered with veteran and capable Agent 99, the only spy whose cover remains intact. Can they work together to thwart the evil world-domination plans of KAOS and its crafty operative?</p>
+          <a href="https://www.themoviedb.org/movie/11665-get-smart" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2007" data-genres="Romance,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/yHA6JEn57MBGp2yGFgYyopJvk2O.jpg" alt="Becoming Jane" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Becoming Jane</h3>
+            <p class="role">饰 Jane Austen</p>
+            <p class="year-tag">2007</p>
+            <p class="overview-short">Though young Jane Austen's financially strapped parents expect her to marry the nephew of wealthy La...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Becoming Jane</h3>
+        <p class="card-meta">2007 · 爱情, 剧情</p>
+        <p class="card-role">饰 Jane Austen</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/yHA6JEn57MBGp2yGFgYyopJvk2O.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Becoming Jane <span class="detail-year">(2007)</span></h2>
+          <p class="detail-role">饰 <strong>Jane Austen</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">爱情</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Though young Jane Austen's financially strapped parents expect her to marry the nephew of wealthy Lady Gresham, Jane herself knows that such a union will destroy her creativity and sense of self-worth. Instead, she becomes involved with Tom Lefroy, a charming but penniless apprentice lawyer who gives her the knowledge of the heart she needs for her future career as a novelist.</p>
+          <a href="https://www.themoviedb.org/movie/2977-becoming-jane" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2006" data-genres="Drama,Comedy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/8912AsVuS7Sj915apArUFbv6F9L.jpg" alt="The Devil Wears Prada" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Devil Wears Prada</h3>
+            <p class="role">饰 Andy Sachs</p>
+            <p class="year-tag">2006</p>
+            <p class="overview-short">A young woman from the Midwest gets more than she bargained for when she moves to New York to become...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Devil Wears Prada</h3>
+        <p class="card-meta">2006 · 剧情, 喜剧</p>
+        <p class="card-role">饰 Andy Sachs</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/8912AsVuS7Sj915apArUFbv6F9L.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Devil Wears Prada <span class="detail-year">(2006)</span></h2>
+          <p class="detail-role">饰 <strong>Andy Sachs</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">喜剧</span>
+          </div>
+          <p class="detail-overview">A young woman from the Midwest gets more than she bargained for when she moves to New York to become a writer and ends up as the assistant to the tyrannical, larger-than-life editor-in-chief of a major fashion magazine.</p>
+          <a href="https://www.themoviedb.org/movie/350-the-devil-wears-prada" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2005" data-genres="Animation,Comedy,Crime,Family,Mystery">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/tjuMvHg7NJmE9hqKD3p86kW2Jvk.jpg" alt="Hoodwinked!" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Hoodwinked!</h3>
+            <p class="role">饰 Red (voice)</p>
+            <p class="year-tag">2005</p>
+            <p class="overview-short">Little Red Riding Hood: A classic story, but there's more to every tale than meets the eye. Before y...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Hoodwinked!</h3>
+        <p class="card-meta">2005 · 动画, 喜剧, 犯罪, 家庭, 悬疑</p>
+        <p class="card-role">饰 Red (voice)</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/tjuMvHg7NJmE9hqKD3p86kW2Jvk.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Hoodwinked! <span class="detail-year">(2005)</span></h2>
+          <p class="detail-role">饰 <strong>Red (voice)</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">动画</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">犯罪</span><span class="tag genre-tag">家庭</span><span class="tag genre-tag">悬疑</span>
+          </div>
+          <p class="detail-overview">Little Red Riding Hood: A classic story, but there's more to every tale than meets the eye. Before you judge a book by its cover, you've got to flip through the pages. In the re-telling of this classic fable, the story begins at the end of the tale and winds its way back. Chief Grizzly and Detective Bill Stork investigate a domestic disturbance at Granny's cottage, involving a karate-kicking Red Riding Hood, a sarcastic wolf and an oafish Woodsman.</p>
+          <a href="https://www.themoviedb.org/movie/10982-hoodwinked" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2005" data-genres="Drama,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg" alt="Brokeback Mountain" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Brokeback Mountain</h3>
+            <p class="role">饰 Lureen Newsome</p>
+            <p class="year-tag">2005</p>
+            <p class="overview-short">In 1960s Wyoming, two men develop a strong emotional and sexual relationship that endures as a lifel...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Brokeback Mountain</h3>
+        <p class="card-meta">2005 · 剧情, 爱情</p>
+        <p class="card-role">饰 Lureen Newsome</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Brokeback Mountain <span class="detail-year">(2005)</span></h2>
+          <p class="detail-role">饰 <strong>Lureen Newsome</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">In 1960s Wyoming, two men develop a strong emotional and sexual relationship that endures as a lifelong connection complicating their lives as they get married and start families of their own.</p>
+          <a href="https://www.themoviedb.org/movie/142-brokeback-mountain" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2005" data-genres="Crime,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/xY4c4bHPCRrwIvkxJ6qRLoyxQVo.jpg" alt="Havoc" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Havoc</h3>
+            <p class="role">饰 Allison Lang</p>
+            <p class="year-tag">2005</p>
+            <p class="overview-short">A wealthy Los Angeles teen and her superficial friends want to break out of suburbia and experience ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Havoc</h3>
+        <p class="card-meta">2005 · 犯罪, 剧情</p>
+        <p class="card-role">饰 Allison Lang</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/xY4c4bHPCRrwIvkxJ6qRLoyxQVo.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Havoc <span class="detail-year">(2005)</span></h2>
+          <p class="detail-role">饰 <strong>Allison Lang</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">犯罪</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">A wealthy Los Angeles teen and her superficial friends want to break out of suburbia and experience Southern California's "gangsta" lifestyle, but problems arise when they provoke the wrath of a violent Latino gang.</p>
+          <a href="https://www.themoviedb.org/movie/14695-havoc" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2004" data-genres="Comedy,Drama,Family,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/upJOyrxxSIxlSZC7KEqJfB1vlGl.jpg" alt="The Princess Diaries 2: Royal Engagement" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Princess Diaries 2: Royal Engagement</h3>
+            <p class="role">饰 Mia Thermopolis</p>
+            <p class="year-tag">2004</p>
+            <p class="overview-short">Mia Thermopolis is now a college graduate and on her way to Genovia to take up her duties as princes...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Princess Diaries 2: Royal Engagement</h3>
+        <p class="card-meta">2004 · 喜剧, 剧情, 家庭, 爱情</p>
+        <p class="card-role">饰 Mia Thermopolis</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/upJOyrxxSIxlSZC7KEqJfB1vlGl.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Princess Diaries 2: Royal Engagement <span class="detail-year">(2004)</span></h2>
+          <p class="detail-role">饰 <strong>Mia Thermopolis</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">剧情</span><span class="tag genre-tag">家庭</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">Mia Thermopolis is now a college graduate and on her way to Genovia to take up her duties as princess. Accompanied by her friend Lilly, Mia continues her 'princess lessons', like riding horses side-saddle and archery. But her already complicated life is turned upside down once again when she learns that she is to take the crown as queen earlier than expected, all while she meets a mysteriously charming young man.</p>
+          <a href="https://www.themoviedb.org/movie/11130-the-princess-diaries-2-royal-engagement" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2004" data-genres="Family,Fantasy,Comedy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/7AyNzwSEpJEG1gBdgwRfXi1cjs8.jpg" alt="Ella Enchanted" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Ella Enchanted</h3>
+            <p class="role">饰 Ella</p>
+            <p class="year-tag">2004</p>
+            <p class="overview-short">Ella lives in a magical world in which each child, at the moment of their birth, is given a virtuous...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Ella Enchanted</h3>
+        <p class="card-meta">2004 · 家庭, 奇幻, 喜剧</p>
+        <p class="card-role">饰 Ella</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/7AyNzwSEpJEG1gBdgwRfXi1cjs8.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Ella Enchanted <span class="detail-year">(2004)</span></h2>
+          <p class="detail-role">饰 <strong>Ella</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">家庭</span><span class="tag genre-tag">奇幻</span><span class="tag genre-tag">喜剧</span>
+          </div>
+          <p class="detail-overview">Ella lives in a magical world in which each child, at the moment of their birth, is given a virtuous "gift" from a fairy godmother. Ella's so-called gift, however, is obedience. This birthright proves itself to be quite the curse once Ella finds herself in the hands of several unscrupulous characters whom she quite literally cannot disobey. Determined to gain control of her life and decisions, Ella sets off on a journey to find her fairy godmother who she hopes will lift the curse. The path, however, isn't easy -- Ella must outwit a slew of unpleasant obstacles including ogres, giants, wicked stepsisters, elves and Prince Charmont's evil uncle, who wants to take over the crown and rule the kingdom.</p>
+          <a href="https://www.themoviedb.org/movie/14442-ella-enchanted" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2002" data-genres="Adventure,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/uLilCY2We3Ore9Ke7CdafntHvmT.jpg" alt="Nicholas Nickleby" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Nicholas Nickleby</h3>
+            <p class="role">饰 Madeline Bray</p>
+            <p class="year-tag">2002</p>
+            <p class="overview-short">Nicholas Nickleby, a young boy in search of a better life, struggles to save his family and friends ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Nicholas Nickleby</h3>
+        <p class="card-meta">2002 · 冒险, 剧情</p>
+        <p class="card-role">饰 Madeline Bray</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/uLilCY2We3Ore9Ke7CdafntHvmT.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Nicholas Nickleby <span class="detail-year">(2002)</span></h2>
+          <p class="detail-role">饰 <strong>Madeline Bray</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">冒险</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Nicholas Nickleby, a young boy in search of a better life, struggles to save his family and friends from the abusive exploitation of his coldheartedly grasping uncle.</p>
+          <a href="https://www.themoviedb.org/movie/29339-nicholas-nickleby" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2001" data-genres="Comedy,Family,Romance">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg" alt="The Princess Diaries" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Princess Diaries</h3>
+            <p class="role">饰 Mia Thermopolis</p>
+            <p class="year-tag">2001</p>
+            <p class="overview-short">A socially awkward but very bright 15-year-old girl being raised by a single mom discovers that she ...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Princess Diaries</h3>
+        <p class="card-meta">2001 · 喜剧, 家庭, 爱情</p>
+        <p class="card-role">饰 Mia Thermopolis</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Princess Diaries <span class="detail-year">(2001)</span></h2>
+          <p class="detail-role">饰 <strong>Mia Thermopolis</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">喜剧</span><span class="tag genre-tag">家庭</span><span class="tag genre-tag">爱情</span>
+          </div>
+          <p class="detail-overview">A socially awkward but very bright 15-year-old girl being raised by a single mom discovers that she is the princess of a small European country because of the recent death of her long-absent father, who, unknown to her, was the crown prince of Genovia. She must make a choice between continuing the life of a San Francisco teen or stepping up to the throne.</p>
+          <a href="https://www.themoviedb.org/movie/9880-the-princess-diaries" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="movie" data-year="2001" data-genres="Adventure,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/1jHSJULA0nEDfVeewlLvppsjve8.jpg" alt="The Other Side of Heaven" loading="lazy">
+        <span class="badge">电影</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>The Other Side of Heaven</h3>
+            <p class="role">饰 Jean Sabin</p>
+            <p class="year-tag">2001</p>
+            <p class="overview-short">John H. Groberg, a middle class kid from Idaho Falls, crosses the Pacific to become a Mormon mission...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">The Other Side of Heaven</h3>
+        <p class="card-meta">2001 · 冒险, 剧情</p>
+        <p class="card-role">饰 Jean Sabin</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/1jHSJULA0nEDfVeewlLvppsjve8.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>The Other Side of Heaven <span class="detail-year">(2001)</span></h2>
+          <p class="detail-role">饰 <strong>Jean Sabin</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电影</span>
+            <span class="tag genre-tag">冒险</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">John H. Groberg, a middle class kid from Idaho Falls, crosses the Pacific to become a Mormon missionary in the remote and exotic Tongan island kingdom during the 1950's. He leaves behind a loving family and the true love of his life, Jean. Through letters and musings across the miles, John shares his humbling and sometimes hilarious adventures with "the girl back home", and her letters buoy up his spirits in difficult times. John must struggle to overcome language barriers, physical hardship and deep-rooted suspicion to earn the trust and love of the Tongan people he has come to serve. Throughout his adventure-filled three years on the islands, he discovers friends and wisdom in the most unlikely places. John H. Groberg's Tongan odyssey will change his life forever.</p>
+          <a href="https://www.themoviedb.org/movie/16651-the-other-side-of-heaven" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div class="section-header">
+  <h2>📺 电视剧作品</h2>
+</div>
+<div class="grid" id="tvGrid">
+
+    <div class="card" data-type="tv" data-year="2022" data-genres="Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/rFlYeo84b5YtzNkN0IonN6ZCPic.jpg" alt="WeCrashed" loading="lazy">
+        <span class="badge">电视剧</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>WeCrashed</h3>
+            <p class="role">饰 Rebekah Neumann</p>
+            <p class="year-tag">2022</p>
+            <p class="overview-short">Inspired by actual events—and the love story at the center of it all. WeWork grew from a single cowo...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">WeCrashed</h3>
+        <p class="card-meta">2022 · 剧情</p>
+        <p class="card-role">饰 Rebekah Neumann</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/rFlYeo84b5YtzNkN0IonN6ZCPic.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>WeCrashed <span class="detail-year">(2022)</span></h2>
+          <p class="detail-role">饰 <strong>Rebekah Neumann</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电视剧</span>
+            <span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Inspired by actual events—and the love story at the center of it all. WeWork grew from a single coworking space into a global brand worth $47 billion in under a decade. Then, in less than a year, its valuation dropped $40 billion. What happened?</p>
+          <a href="https://www.themoviedb.org/tv/117821-wecrashed" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="tv" data-year="2021" data-genres="Sci-Fi & Fantasy,Drama">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/szoC8f6wAXGmgn0aiSDroRx7Ngs.jpg" alt="Solos" loading="lazy">
+        <span class="badge">电视剧</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Solos</h3>
+            <p class="role">饰 Leah</p>
+            <p class="year-tag">2021</p>
+            <p class="overview-short">Anthology series telling character-driven stories set at different moments in time, aiming to showca...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Solos</h3>
+        <p class="card-meta">2021 · Sci-Fi & Fantasy, 剧情</p>
+        <p class="card-role">饰 Leah</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/szoC8f6wAXGmgn0aiSDroRx7Ngs.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Solos <span class="detail-year">(2021)</span></h2>
+          <p class="detail-role">饰 <strong>Leah</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电视剧</span>
+            <span class="tag genre-tag">Sci-Fi & Fantasy</span><span class="tag genre-tag">剧情</span>
+          </div>
+          <p class="detail-overview">Anthology series telling character-driven stories set at different moments in time, aiming to showcase that during people's most isolated moments, and in disparate circumstances, the human experience connects everyone.</p>
+          <a href="https://www.themoviedb.org/tv/119279-solos" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="tv" data-year="2019" data-genres="Comedy">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/cP9CJ9nvPT3cnnBSlGFgwq7odIR.jpg" alt="Modern Love" loading="lazy">
+        <span class="badge">电视剧</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Modern Love</h3>
+            <p class="role">饰 Lexi</p>
+            <p class="year-tag">2019</p>
+            <p class="overview-short">An unlikely friendship. A lost love resurfaced. A marriage at its turning point. A date that might n...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Modern Love</h3>
+        <p class="card-meta">2019 · 喜剧</p>
+        <p class="card-role">饰 Lexi</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/cP9CJ9nvPT3cnnBSlGFgwq7odIR.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Modern Love <span class="detail-year">(2019)</span></h2>
+          <p class="detail-role">饰 <strong>Lexi</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电视剧</span>
+            <span class="tag genre-tag">喜剧</span>
+          </div>
+          <p class="detail-overview">An unlikely friendship. A lost love resurfaced. A marriage at its turning point. A date that might not have been a date. An unconventional new family. These are unique stories about the joys and tribulations of love, each inspired by true events.</p>
+          <a href="https://www.themoviedb.org/tv/91602-modern-love" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-type="tv" data-year="1999" data-genres="Drama,Comedy,Documentary">
+      <div class="card-poster">
+        <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/kS1tXqVxXUtnmCVP8fp115EHGDg.jpg" alt="Get Real" loading="lazy">
+        <span class="badge">电视剧</span>
+        <div class="card-overlay">
+          <div class="card-info">
+            <h3>Get Real</h3>
+            <p class="role">饰 Meghan Green</p>
+            <p class="year-tag">1999</p>
+            <p class="overview-short">Get Real was a short-lived comedy-drama on the FOX Network centering on the fictional Green family o...</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">Get Real</h3>
+        <p class="card-meta">1999 · 剧情, 喜剧, 纪录片</p>
+        <p class="card-role">饰 Meghan Green</p>
+      </div>
+      <div class="card-details" style="display:none;">
+        <div class="detail-backdrop" style="background-image:url(https://media.themoviedb.org/t/p/w780/kS1tXqVxXUtnmCVP8fp115EHGDg.jpg)">
+          <div class="detail-backdrop-overlay"></div>
+        </div>
+        <div class="detail-content">
+          <h2>Get Real <span class="detail-year">(1999)</span></h2>
+          <p class="detail-role">饰 <strong>Meghan Green</strong></p>
+          <div class="detail-tags">
+            <span class="tag">电视剧</span>
+            <span class="tag genre-tag">剧情</span><span class="tag genre-tag">喜剧</span><span class="tag genre-tag">纪录片</span>
+          </div>
+          <p class="detail-overview">Get Real was a short-lived comedy-drama on the FOX Network centering on the fictional Green family of Los Angeles. It ran from September 1999 to April 2000. It starred Eric Christian Olsen and Anne Hathaway in very early roles, as the older siblings to central character of the series, youngest child, Kenny.</p>
+          <a href="https://www.themoviedb.org/tv/3159-get-real" target="_blank" class="tmdb-link">在 TMDb 查看详情 →</a>
+          <button class="close-detail">收起 ↑</button>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div class="add-actor">
+  <h3>➕ 扩充演员</h3>
+  <p style="color:var(--text-secondary);margin-bottom:16px;">输入其他演员名字，添加到本页展示</p>
+  <div class="input-group">
+    <input type="text" id="actorName" placeholder="例如：Emma Stone, Leonardo DiCaprio...">
+    <button onclick="addActor()">添加</button>
+  </div>
+  <p class="hint">提示：此功能需要配合后端服务或 GitHub Actions 实现数据抓取</p>
+  <div class="result" id="actorResult"></div>
+</div>
+
+<footer class="footer">
+  <p>数据来源：<a href="https://www.themoviedb.org" target="_blank" style="color:var(--accent)">The Movie Database (TMDb)</a></p>
+  <p style="margin-top:8px;">© 2026 Anne Hathaway Filmography · 仅供学习交流使用</p>
+</footer>
+
+<script>
+function filterCards() {
+  const search = document.getElementById('searchInput').value.toLowerCase();
+  const year = document.getElementById('yearFilter').value;
+  const genre = document.getElementById('genreFilter').value;
+  const type = document.getElementById('typeFilter').value;
+  
+  document.querySelectorAll('.card').forEach(card => {
+    const title = card.querySelector('.card-title')?.textContent.toLowerCase() || '';
+    const role = card.querySelector('.card-role')?.textContent.toLowerCase() || '';
+    const cardYear = card.dataset.year;
+    const cardGenres = card.dataset.genres || '';
+    const cardType = card.dataset.type;
+    
+    let show = true;
+    if (search && !title.includes(search) && !role.includes(search)) show = false;
+    if (year && cardYear !== year) show = false;
+    if (genre && !cardGenres.includes(genre)) show = false;
+    if (type && cardType !== type) show = false;
+    
+    card.classList.toggle('hidden', !show);
+  });
+}
+
+function resetFilters() {
+  document.getElementById('searchInput').value = '';
+  document.getElementById('yearFilter').value = '';
+  document.getElementById('genreFilter').value = '';
+  document.getElementById('typeFilter').value = '';
+  filterCards();
+}
+
+document.addEventListener('click', function(e) {
+  const card = e.target.closest('.card');
+  const closeBtn = e.target.closest('.close-detail');
+  const tmdbLink = e.target.closest('.tmdb-link');
+  
+  if (closeBtn) {
+    closeBtn.closest('.card-details').style.display = 'none';
+    document.body.style.overflow = '';
+    return;
+  }
+  
+  if (tmdbLink) return;
+  
+  if (card) {
+    const details = card.querySelector('.card-details');
+    if (details && details.style.display === 'none') {
+      details.style.display = 'block';
+      document.body.style.overflow = 'hidden';
+    }
+  }
+});
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.card-details').forEach(d => d.style.display = 'none');
+    document.body.style.overflow = '';
+  }
+});
+
+function refreshData() {
+  alert('刷新功能说明：\n\n要获取最新影片数据，请运行以下命令更新数据：\n\n1. 访问 TMDb 对应演员页面\n2. 重新抓取作品数据\n3. 更新 index.html 中的卡片内容\n\n或配置 GitHub Actions 定时自动抓取。');
+}
+
+function addActor() {
+  const name = document.getElementById('actorName').value.trim();
+  const result = document.getElementById('actorResult');
+  
+  if (!name) {
+    result.innerHTML = '<p style="color:#ff6b6b;">请输入演员名字</p>';
+    result.classList.add('show');
+    return;
+  }
+  
+  result.innerHTML = `<p>🔍 正在搜索 <strong>${name}</strong>...</p><p style="margin-top:8px;color:var(--text-muted);">💡 静态页面无法直接调用 TMDb API（需要 Key）。推荐方案：</p><ul style="margin-top:8px;padding-left:20px;color:var(--text-secondary);"><li>注册免费 TMDb API Key（https://www.themoviedb.org/settings/api）</li><li>在 GitHub 仓库中添加 GitHub Action 定时抓取数据</li><li>或使用 Cloudflare Workers / Vercel Serverless 做 API 代理</li></ul>`;
+  result.classList.add('show');
+}
+</script>
+
+</body>
+</html>
