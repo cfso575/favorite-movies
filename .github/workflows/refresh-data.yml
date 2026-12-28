@@ -1,0 +1,51 @@
+name: Refresh Actor Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium --with-deps
+
+      - name: Refresh actor data from TMDb (browser-based)
+        run: python3 refresh_data.py
+
+      - name: Regenerate actor pages
+        run: |
+          for f in data/*.json; do
+            slug=$(basename "$f" .json)
+            if [ "$slug" != "actors" ]; then
+              python3 generate_actor.py "$f"
+            fi
+          done
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: refresh actor data from TMDb [skip ci]"
+            git push
+          fi

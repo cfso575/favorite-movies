@@ -68,7 +68,12 @@
     .actor-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; padding: 14px; }
     .toolbar { padding: 12px; }
     .toolbar input[type="text"] { min-width: 120px; }
-  }
+    .refresh-status { font-size: 13px; margin-left: 12px; }
+    .refresh-status.info { color: var(--text-secondary, #888); }
+    .refresh-status.success { color: #4caf50; }
+    .refresh-status.error { color: #f44336; }
+    .refresh-status.warn { color: #ff9800; }
+    }
 </style>
 </head>
 <body>
@@ -81,7 +86,8 @@
 
 <div class="toolbar">
   <input type="text" id="searchInput" placeholder="🔍 搜索演员名字..." oninput="filterActors()">
-  <button class="btn" onclick="location.reload()">🔄 刷新</button>
+  <button class="btn" id="refreshBtn" onclick="triggerRefresh()">🔄 刷新数据</button>
+  <span class="refresh-status" id="refreshStatus"></span>
 </div>
 
 <div class="section-header"><h2>🎭 全部演员</h2></div>
@@ -184,6 +190,81 @@ function copyAddInstructions() {
 }
 
 loadActors();
+
+// === Refresh via GitHub Actions ===
+const GH_REPO = 'cfso575/favorite-movies';
+const GH_WORKFLOW = 'refresh-data.yml';
+let lastKnownUpdate = null;
+
+// Read current lastUpdated from actors.json on load
+async function readLastUpdated() {
+  try {
+    const res = await fetch('data/actors.json?v=' + Date.now());
+    const data = await res.json();
+    lastKnownUpdate = data.actors?.[0]?.lastUpdated || null;
+  } catch (e) { /* ignore */ }
+}
+readLastUpdated();
+
+function setRefreshStatus(text, type) {
+  const el = document.getElementById('refreshStatus');
+  el.textContent = text;
+  el.className = 'refresh-status ' + (type || '');
+}
+
+async function triggerRefresh() {
+  const btn = document.getElementById('refreshBtn');
+  btn.disabled = true;
+  btn.textContent = '⏳ 触发中...';
+  setRefreshStatus('正在打开 GitHub Actions 页面...', 'info');
+
+  // Open GitHub Actions workflow dispatch page in new tab
+  // User clicks "Run workflow" there (one click), then we poll for data update
+  const actionsUrl = 'https://github.com/' + GH_REPO + '/actions/workflows/' + GH_WORKFLOW;
+  const win = window.open(actionsUrl, '_blank');
+
+  if (!win) {
+    setRefreshStatus('⚠️ 弹出窗口被拦截，请允许弹出后重试', 'error');
+    btn.disabled = false;
+    btn.textContent = '🔄 刷新数据';
+    return;
+  }
+
+  btn.textContent = '⏳ 等待运行...';
+  setRefreshStatus('已打开 GitHub Actions 页面 → 请点击底部「Run workflow」按钮，完成后页面会自动更新', 'info');
+
+  // Poll for data change every 15 seconds, up to 5 minutes
+  let attempts = 0;
+  const maxAttempts = 20;
+  const poll = setInterval(async () => {
+    attempts++;
+    try {
+      const res = await fetch('data/actors.json?poll=' + Date.now());
+      const data = await res.json();
+      const currentUpdate = data.actors?.[0]?.lastUpdated || null;
+
+      if (currentUpdate && currentUpdate !== lastKnownUpdate) {
+        clearInterval(poll);
+        setRefreshStatus('✅ 数据已更新！3秒后刷新页面...', 'success');
+        btn.textContent = '🔄 刷新数据';
+        btn.disabled = false;
+        setTimeout(() => location.reload(), 3000);
+        return;
+      }
+
+      if (attempts >= maxAttempts) {
+        clearInterval(poll);
+        setRefreshStatus('⏱ 超时未检测到更新。如果 workflow 已完成，请手动刷新页面。', 'warn');
+        btn.textContent = '🔄 刷新数据';
+        btn.disabled = false;
+      } else {
+        setRefreshStatus('等待中... (' + attempts + '/' + maxAttempts + ') 点击「Run workflow」后约需2-3分钟', 'info');
+      }
+    } catch (e) {
+      // fetch error during poll - keep trying
+    }
+  }, 15000);
+}
 </script>
 
 </body>

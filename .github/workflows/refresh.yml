@@ -1,0 +1,56 @@
+name: Refresh Movie Data
+
+on:
+  # Manual trigger from the site or GitHub UI
+  workflow_dispatch:
+  # Nightly at 03:17 UTC (03:17 CST next day roughly; picks up new releases daily)
+  schedule:
+    - cron: '17 3 * * *'
+  # Also allow manual trigger via repository_dispatch (in case we wire a webhook later)
+  repository_dispatch:
+    types: [refresh]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Refresh actor data from TMDb
+        run: python refresh_data.py
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push changes
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: auto-refresh actor data from TMDb [skip ci]"
+          git push
+
+      - name: Summary
+        run: |
+          if [ "${{ steps.changes.outputs.changed }}" == "true" ]; then
+            echo "✅ Data refreshed and pushed." >> "$GITHUB_STEP_SUMMARY"
+            git diff --stat HEAD~1 >> "$GITHUB_STEP_SUMMARY" || true
+          else
+            echo "ℹ️ No new titles found — data is already up to date." >> "$GITHUB_STEP_SUMMARY"
+          fi
