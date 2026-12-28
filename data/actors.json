@@ -1,0 +1,15 @@
+{
+  "actors": [
+    {
+      "slug": "anne-hathaway",
+      "name": "Anne Hathaway",
+      "name_zh": "安妮·海瑟薇",
+      "tmdb_id": 1813,
+      "bio": "Anne Jacqueline Hathaway，1982年11月12日出生于美国纽约布鲁克林，美国女演员、歌手。凭借《悲惨世界》中的芳汀一角获得第85届奥斯卡金像奖最佳女配角奖。",
+      "cover": "https://media.themoviedb.org/t/p/w300_and_h450_face/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "movieCount": 46,
+      "tvCount": 4,
+      "lastUpdated": "2026-12-29"
+    }
+  ]
+}
