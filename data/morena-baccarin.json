@@ -1,0 +1,691 @@
+{
+  "slug": "morena-baccarin",
+  "person": {
+    "name": "Morena Baccarin",
+    "name_zh": "莫瑞娜·巴卡琳",
+    "tmdb_id": 54882,
+    "bio": "Morena Baccarin（1979年6月2日出生）是一位巴西裔美国女演员，因在《萤火虫》中饰演 Inara Serra、在《星际之门：SG-1》中饰演 Adria、以及在《V》中饰演 Anna 而闻名。她还因在《死侍》系列中饰演 Vanessa 而广为人知。",
+    "profile": "https://media.themoviedb.org/t/p/w300_and_h450_face/4gyHyg6FJ1oFczOm5pmMkdEEo2J.jpg"
+  },
+  "lastUpdated": "2026-12-29",
+  "movies": [
+    {
+      "title": "Masters of the Universe (2026)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+      "overview": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe.",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "year": 2026,
+      "title_en": "Masters of the Universe",
+      "role": "as The Sorceress",
+      "type": "movie",
+      "tmdbPath": "/movie/454639-masters-of-the-universe",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg"
+    },
+    {
+      "title": "The Wrecking Crew (2026)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+      "overview": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "year": 2026,
+      "title_en": "The Wrecking Crew",
+      "role": "as Valentina",
+      "type": "movie",
+      "tmdbPath": "/movie/1168190-the-wrecking-crew",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg"
+    },
+    {
+      "title": "Greenland 2: Migration (2026)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
+      "overview": "Having found the safety of the Greenland bunker after the comet Clarke decimated the Earth, the Garrity family must now risk everything to embark on a perilous journey across the wasteland of Europe to find a new home.",
+      "genres": [
+        "Adventure",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "year": 2026,
+      "title_en": "Greenland 2: Migration",
+      "role": "as Allison Garrity",
+      "type": "movie",
+      "tmdbPath": "/movie/840464-greenland-2-migration",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg"
+    },
+    {
+      "title": "Elevation (2024)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg",
+      "overview": "Post-apocalyptic survivors find refuge in the Rocky Mountains to hide from giant, insect-like creatures that can't live above 8,000 feet. However, when one of them needs life-saving supplies, they risk it all to venture into the danger zone.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "year": 2024,
+      "title_en": "Elevation",
+      "role": "as Nina",
+      "type": "movie",
+      "tmdbPath": "/movie/1035048-elevation",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg"
+    },
+    {
+      "title": "Millers in Marriage (2024)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/z7UvGuQ8pSs0JJP3QYCAIsNzYXI.jpg",
+      "overview": "Eve Miller, a former indie rock singer, struggles with her toxic marriage while growing attracted to a music journalist. Her sister Maggie, a bestselling author, faces marital discord as her career overshadows her husband's.",
+      "genres": [
+        "Drama"
+      ],
+      "year": 2024,
+      "title_en": "Millers in Marriage",
+      "role": "as Tina",
+      "type": "movie",
+      "tmdbPath": "/movie/1319968-millers-in-marriage",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/z7UvGuQ8pSs0JJP3QYCAIsNzYXI.jpg"
+    },
+    {
+      "title": "Deadpool & Wolverine (2024)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "year": 2024,
+      "title_en": "Deadpool & Wolverine",
+      "role": "as Vanessa",
+      "type": "movie",
+      "tmdbPath": "/movie/533535-deadpool-wolverine",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
+    },
+    {
+      "title": "Fast Charlie (2023)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg",
+      "overview": "When his aging mob boss is whacked, Charlie Swift, a loyal friend and hired gun, will stop at nothing to destroy the upcoming crew that took him out.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "year": 2023,
+      "title_en": "Fast Charlie",
+      "role": "as Marcie Kramer",
+      "type": "movie",
+      "tmdbPath": "/movie/945937-fast-charlie",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg"
+    },
+    {
+      "title": "Last Looks (2022)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/ud0XdA2xAghDR66j3I84DnNlC2g.jpg",
+      "overview": "A disgraced ex-cop seeks solace by moving to the woods, but his quiet life comes to an end when a private eye recruits him to investigate the murder of an eccentric TV star's wife.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "year": 2022,
+      "title_en": "Last Looks",
+      "role": "as Lorena",
+      "type": "movie",
+      "tmdbPath": "/movie/557946-last-looks",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ud0XdA2xAghDR66j3I84DnNlC2g.jpg"
+    },
+    {
+      "title": "The Good House (2021)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg",
+      "overview": "When wry New England realtor Hildy Good rekindles a romance with her old high-school flame, Frank Getchell, it ignites long-buried emotions and family secrets that propel Hildy toward a reckoning with the one person she's been avoiding for decades: herself. Based on the best-selling novel by Ann Leary.",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedy"
+      ],
+      "year": 2021,
+      "title_en": "The Good House",
+      "role": "as Rebecca McAllister",
+      "type": "movie",
+      "tmdbPath": "/movie/633657-the-good-house",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg"
+    },
+    {
+      "title": "Greenland (2020)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg",
+      "overview": "John Garrity, his estranged wife and their young son embark on a perilous journey to find sanctuary as a planet-killing comet hurtles toward Earth. Amid terrifying accounts of cities getting levelled, the Garritys experience the best and worst in humanity. As the countdown to the global apocalypse approaches zero, their incredible trek culminates in a desperate and last-minute flight to a possible safe haven.",
+      "genres": [
+        "Thriller",
+        "Action",
+        "Science Fiction"
+      ],
+      "year": 2020,
+      "title_en": "Greenland",
+      "role": "as Allison Garrity",
+      "type": "movie",
+      "tmdbPath": "/movie/524047-greenland",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg"
+    },
+    {
+      "title": "To Your Last Death (2019)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/btV7OWc6IbjrwZiB75klmgi3CsY.jpg",
+      "overview": "In order to save her siblings, a young woman takes on her father and the powerful entity known as Gamemaster, who ensnares humans into diabolical plots while her species gambles on the outcome.",
+      "genres": [
+        "Animation",
+        "Horror"
+      ],
+      "year": 2019,
+      "title_en": "To Your Last Death",
+      "role": "as Gamemaster (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/366171-to-your-last-death",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/btV7OWc6IbjrwZiB75klmgi3CsY.jpg"
+    },
+    {
+      "title": "Ode to Joy (2019)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/tpYPids0rVYTrtEjKPeXWZNwBk3.jpg",
+      "overview": "Charlie suffers from a serious disease that causes acute narcolepsy whenever he is happy. Although he develops a variety of techniques to deny himself pleasure and deal with his sleep issues, they’re put to the test when he falls in love.",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "year": 2019,
+      "title_en": "Ode to Joy",
+      "role": "as Francesca",
+      "type": "movie",
+      "tmdbPath": "/movie/501989-ode-to-joy",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/tpYPids0rVYTrtEjKPeXWZNwBk3.jpg"
+    },
+    {
+      "title": "Framing John DeLorean (2019)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg",
+      "overview": "A documentary interspersed with acted scenes, this portrait of John DeLorean covers the brilliant but tragically flawed automaker's rise to stardom and shocking down fall.",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "year": 2019,
+      "title_en": "Framing John DeLorean",
+      "role": "as Cristina Ferrare",
+      "type": "movie",
+      "tmdbPath": "/movie/544003-framing-john-delorean",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg"
+    },
+    {
+      "title": "Once Upon a Deadpool (2018)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg",
+      "overview": "A kidnapped Fred Savage is forced to endure Deadpool's PG-13 rendition of Deadpool 2, as a Princess Bride-esque story full of magic, wonder, and zero Fs.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "year": 2018,
+      "title_en": "Once Upon a Deadpool",
+      "role": "as Vanessa",
+      "type": "movie",
+      "tmdbPath": "/movie/567604-once-upon-a-deadpool",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg"
+    },
+    {
+      "title": "Elliot: The Littlest Reindeer (2018)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/sYq809WTep01HO5oJR9o9VbEDJv.jpg",
+      "overview": "When Blitzen announces his retirement on December 21st, a miniature horse has 3 days to fulfill his lifelong dream of earning a spot on Santa's team at the North Pole try-outs.",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure"
+      ],
+      "year": 2018,
+      "title_en": "Elliot: The Littlest Reindeer",
+      "role": "as Corkie (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/455842-elliot-the-littlest-reindeer",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/sYq809WTep01HO5oJR9o9VbEDJv.jpg"
+    },
+    {
+      "title": "Deadpool 2 (2018)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
+      "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "year": 2018,
+      "title_en": "Deadpool 2",
+      "role": "as Vanessa",
+      "type": "movie",
+      "tmdbPath": "/movie/383498-deadpool-2",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg"
+    },
+    {
+      "title": "Deadpool (2016)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "overview": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "year": 2016,
+      "title_en": "Deadpool",
+      "role": "as Vanessa",
+      "type": "movie",
+      "tmdbPath": "/movie/293660-deadpool",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/3E53WEZJqP6aM84D8CckXx4pIHw.jpg"
+    },
+    {
+      "title": "Batman: Bad Blood (2016)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg",
+      "overview": "When Batman goes missing, it takes the entire Bat \"family\" - including Batwoman and Batwing - to keep the peace in Gotham and unravel the mystery behind the Dark Knight's disappearance.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Animation",
+        "Adventure",
+        "Crime"
+      ],
+      "year": 2016,
+      "title_en": "Batman: Bad Blood",
+      "role": "as Talia al Ghul (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/366924-batman-bad-blood",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg"
+    },
+    {
+      "title": "Spy (2015)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg",
+      "overview": "A desk-bound CIA analyst volunteers to go undercover to infiltrate the world of a deadly arms dealer, and prevent diabolical global disaster.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "year": 2015,
+      "title_en": "Spy",
+      "role": "as Karen Walker",
+      "type": "movie",
+      "tmdbPath": "/movie/238713-spy",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg"
+    },
+    {
+      "title": "Son of Batman (2014)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+      "overview": "Batman learns he has a violent, unruly pre-teen son, secretly raised by the terrorist group known as The League of Assassins.",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "year": 2014,
+      "title_en": "Son of Batman",
+      "role": "as Talia al Ghul (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/251519-son-of-batman",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg"
+    },
+    {
+      "title": "Back in the Day (2014)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/ic42z1TNNQ8DdU9iN9juqKWhA18.jpg",
+      "overview": "Sometimes in order to move forward, you have to go back. And in this raunchy comedy, Jim Owens does just that when he heads home for his high school reunion. In an attempt to relive the glory days with his boys and explore an old romance, he nearly destroys his hometown and friendships.",
+      "genres": [
+        "Comedy"
+      ],
+      "year": 2014,
+      "title_en": "Back in the Day",
+      "role": "as Lori",
+      "type": "movie",
+      "tmdbPath": "/movie/228028-back-in-the-day",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ic42z1TNNQ8DdU9iN9juqKWhA18.jpg"
+    },
+    {
+      "title": "Look Again (2011)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/eyvDgWlDiDEnreVItdv2xD8RkfM.jpg",
+      "overview": "Just as her life is coming together, Allison experiences a terrible tragedy when her boyfriend is murdered by an intruder from whom the woman herself barely escapes. The police capture a man they believe to be the killer, but Allison, still unsettled, has her doubts. Things take a frightening turn when she meets her friend's new boyfriend and suspects him to be the killer.",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "TV Movie",
+        "Crime"
+      ],
+      "year": 2011,
+      "title_en": "Look Again",
+      "role": "as Allison Brown",
+      "type": "movie",
+      "tmdbPath": "/movie/137284-look-again",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/eyvDgWlDiDEnreVItdv2xD8RkfM.jpg"
+    },
+    {
+      "title": "Stolen (2009)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/8DjMTNlipJjOVYewxKcWKvphp2i.jpg",
+      "overview": "A detective becomes obsessed with solving a child's 50-year-old murder, uncovering striking similarities between the case and his son's disappearance.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "year": 2009,
+      "title_en": "Stolen",
+      "role": "as Rose Montgomery",
+      "type": "movie",
+      "tmdbPath": "/movie/38850-stolen-lives",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8DjMTNlipJjOVYewxKcWKvphp2i.jpg"
+    },
+    {
+      "title": "Death in Love (2008)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/bhHslpe5QunkPS6CbWj3zrDRkY9.jpg",
+      "overview": "Death in Love is a psychosexual-thriller about a love affair between a Jewish woman and a doctor overseeing human experimentation at a Nazi German concentration camp, and the impact this has on her sons' lives in the 1990s.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "year": 2008,
+      "title_en": "Death in Love",
+      "role": "as Beautiful Woman",
+      "type": "movie",
+      "tmdbPath": "/movie/30302-death-in-love",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/bhHslpe5QunkPS6CbWj3zrDRkY9.jpg"
+    },
+    {
+      "title": "Stargate: The Ark of Truth (2008)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/kIqsCdZBmKYuPwaDnrFYzK1gqlM.jpg",
+      "overview": "SG-1 searches for an ancient weapon which could help them defeat the Ori, and discover it may be in the Ori's own home galaxy. As the Ori prepare to send ships through to the Milky Way to attack Earth, SG-1 travels to the Ori galaxy aboard the Odyssey. The International Oversight committee have their own plans and SG-1 finds themselves in a distant galaxy fighting two powerful enemies.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction",
+        "TV Movie"
+      ],
+      "year": 2008,
+      "title_en": "Stargate: The Ark of Truth",
+      "role": "as Adria",
+      "type": "movie",
+      "tmdbPath": "/movie/13001-stargate-the-ark-of-truth",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/kIqsCdZBmKYuPwaDnrFYzK1gqlM.jpg"
+    },
+    {
+      "title": "Sands of Oblivion (2007)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/xhleoNJeavnKo8fQMovGkzFfBrn.jpg",
+      "overview": "The film tells the story of a prop from the 1923 movie The Ten Commandments that was actually an authentic artifact from antiquity with cursed powers. In the modern day these resurface leading to murder and mayhem.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "TV Movie"
+      ],
+      "year": 2007,
+      "title_en": "Sands of Oblivion",
+      "role": "as Alice Carter",
+      "type": "movie",
+      "tmdbPath": "/movie/23816-sands-of-oblivion",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xhleoNJeavnKo8fQMovGkzFfBrn.jpg"
+    },
+    {
+      "title": "Serenity (2005)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg",
+      "overview": "A group of rebels travel the outskirts of space evading the sinister Alliance regime. Their lives of smuggling and cargo-running are interrupted by a psychic passenger who harbours a dangerous secret. Soon, the crew find themselves being pursued by an Alliance agent who will stop at nothing to find them.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "year": 2005,
+      "title_en": "Serenity",
+      "role": "as Inara Serra",
+      "type": "movie",
+      "tmdbPath": "/movie/16320-serenity",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg"
+    },
+    {
+      "title": "Roger Dodger (2002)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/cGfo8maMxoI1W9qA8KcYA7sw10s.jpg",
+      "overview": "A smooth-talking ad executive attributes his remarkable success with women to his ability to manipulate their emotions from the moment he first meets them. When his teenage nephew drops in for a visit, he soon learns that his approach isn't as foolproof as he thought when he attempts to teach the boy how to pick up women.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "year": 2002,
+      "title_en": "Roger Dodger",
+      "role": "as Girl in Bar",
+      "type": "movie",
+      "tmdbPath": "/movie/13441-roger-dodger",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/cGfo8maMxoI1W9qA8KcYA7sw10s.jpg"
+    },
+    {
+      "title": "Way Off Broadway (2001)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/8ZjA5xmjVQMoOh9RkCQUoplDJBm.jpg",
+      "overview": "Way Off Broadway is the story of five friends who, frustrated by the abrupt juxtaposition of being successful artists on the university level to poor struggling artists in New York City, take a crash course in life as they explore the dynamic of conflict in friendship involving sex, love, failure and betrayal.",
+      "genres": [
+        "Drama"
+      ],
+      "year": 2001,
+      "title_en": "Way Off Broadway",
+      "role": "as Rebecca",
+      "type": "movie",
+      "tmdbPath": "/movie/292942-way-off-broadway",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8ZjA5xmjVQMoOh9RkCQUoplDJBm.jpg"
+    },
+    {
+      "title": "Perfume (2001)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg",
+      "overview": "A week in the lives of a group of models, photographers, agents, reporters, publicists and other characters during a wild modeling show in New York City.",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "year": 2001,
+      "title_en": "Perfume",
+      "role": "as Monica",
+      "type": "movie",
+      "tmdbPath": "/movie/61016-perfume",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg"
+    }
+  ],
+  "tvShows": [
+    {
+      "title": "Sheriff Country (2025)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+      "overview": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "year": 2025,
+      "title_en": "Sheriff Country",
+      "role": "31 episodes as Mickey Fox",
+      "type": "tv",
+      "tmdbPath": "/tv/253391-sheriff-country",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg"
+    },
+    {
+      "title": "Fire Country (2022)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+      "overview": "Seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "year": 2024,
+      "title_en": "Fire Country",
+      "role": "7 episodes as Mickey Fox",
+      "type": "tv",
+      "tmdbPath": "/tv/202297-fire-country",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg"
+    },
+    {
+      "title": "The Endgame (2022)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg",
+      "overview": "A high-stakes thriller about Elena Federova, a very recently captured international arms dealer and brilliant criminal mastermind who even in captivity orchestrates a number of coordinated bank heists, and Val Turner, the principled, relentless and socially outcast FBI agent who will stop at nothing to foil her ambitious plan.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "year": 2022,
+      "title_en": "The Endgame",
+      "role": "10 episodes as Elena Federova",
+      "type": "tv",
+      "tmdbPath": "/tv/134375-the-endgame",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg"
+    },
+    {
+      "title": "Gotham (2014)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg",
+      "overview": "Everyone knows the name Commissioner Gordon. He is one of the crime world's greatest foes, a man whose reputation is synonymous with law and order. But what is known of Gordon's story and his rise from rookie detective to Police Commissioner? What did it take to navigate the multiple layers of corruption that secretly ruled Gotham City, the spawning ground of the world's most iconic villains? And what circumstances created them – the larger-than-life personas who would become Catwoman, The Penguin, The Riddler, Two-Face and The Joker?",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Sci-Fi & Fantasy"
+      ],
+      "year": 2015,
+      "title_en": "Gotham",
+      "role": "45 episodes as Leslie Thompkins 24 episodes as Dr. Leslie \"Lee\" Thompkins",
+      "type": "tv",
+      "tmdbPath": "/tv/60708-gotham",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg"
+    },
+    {
+      "title": "The Flash (2014)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "overview": "After being struck by lightning, CSI investigator Barry Allen awakens from a nine-month coma to discover he has been granted the gift of super speed. Teaming up with S.T.A.R. Labs, Barry takes on the persona of The Flash, the Fastest Man Alive, to protect his city.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "year": 2014,
+      "title_en": "The Flash",
+      "role": "31 episodes as Gideon (voice) (uncredited)",
+      "type": "tv",
+      "tmdbPath": "/tv/60735-the-flash",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/yZevl2vHQgmosfwUdVNzviIfaWS.jpg"
+    },
+    {
+      "title": "Homeland (2011)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+      "overview": "CIA officer Carrie Mathison is tops in her field despite being bipolar, which makes her volatile and unpredictable. With the help of her long-time mentor Saul Berenson, Carrie fearlessly risks everything, including her personal well-being and even sanity, at every turn.",
+      "genres": [
+        "Drama",
+        "War & Politics",
+        "Crime"
+      ],
+      "year": 2011,
+      "title_en": "Homeland",
+      "role": "36 episodes as Jessica Brody",
+      "type": "tv",
+      "tmdbPath": "/tv/1407-homeland",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg"
+    },
+    {
+      "title": "The Mentalist (2008)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "year": 2011,
+      "title_en": "The Mentalist",
+      "role": "3 episodes as Erica Flynn",
+      "type": "tv",
+      "tmdbPath": "/tv/5920-the-mentalist",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+    },
+    {
+      "title": "V (2009)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg",
+      "overview": "A re-imagining of the 1980s miniseries about the world's first encounter with an alien race in which the aliens call themselves The Visitors, and have a seemingly friendly agenda that may or may not be a cover for something more malevolent.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "year": 2009,
+      "title_en": "V",
+      "role": "22 episodes as Anna",
+      "type": "tv",
+      "tmdbPath": "/tv/21494-v",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg"
+    },
+    {
+      "title": "Heartland (2007)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/x9BA5GJyCzDrVf2Nkhi9Kf1fmcL.jpg",
+      "overview": "Dr. Nathaniel Grant is a pioneering organ-transplant surgeon who takes risks that other doctors would not in order to save the lives of his patients. He works closely with his ex-wife, Kate Armstrong, an organ-donor coordinator with whom he has a volatile relationship. Grant's arrogance and willingness to perform risky procedures causes him to butt heads with the hospital administration. But his main focus is on his intense relationship with his job and his patients, often at the expense of his family.",
+      "genres": [
+        "Drama"
+      ],
+      "year": 2007,
+      "title_en": "Heartland",
+      "role": "10 episodes as Jessica Kivala",
+      "type": "tv",
+      "tmdbPath": "/tv/2756-heartland",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/x9BA5GJyCzDrVf2Nkhi9Kf1fmcL.jpg"
+    },
+    {
+      "title": "Stargate SG-1 (1997)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg",
+      "overview": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "year": 2006,
+      "title_en": "Stargate SG-1",
+      "role": "5 episodes as Adria",
+      "type": "tv",
+      "tmdbPath": "/tv/4629-stargate-sg-1",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg"
+    },
+    {
+      "title": "The O.C. (2003)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg",
+      "overview": "Ryan Atwood, a teen from the wrong side of the tracks, moves in with a wealthy family willing to give him a chance. But Ryan's arrival disturbs the status quo of the affluent, privileged community of Newport Beach, California.",
+      "genres": [
+        "Drama"
+      ],
+      "year": 2006,
+      "title_en": "The O.C.",
+      "role": "3 episodes as Maya Griffin",
+      "type": "tv",
+      "tmdbPath": "/tv/2673-the-o-c",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg"
+    },
+    {
+      "title": "Justice League Unlimited (2004)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/vRRvCUREeqqnp3hHdqep83eQjdP.jpg",
+      "overview": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe.",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "year": 2005,
+      "title_en": "Justice League Unlimited",
+      "role": "3 episodes as Black Canary (voice)",
+      "type": "tv",
+      "tmdbPath": "/tv/84200-justice-league-unlimited",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vRRvCUREeqqnp3hHdqep83eQjdP.jpg"
+    },
+    {
+      "title": "Firefly (2002)",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+      "overview": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "year": 2002,
+      "title_en": "Firefly",
+      "role": "11 episodes as Inara Serra",
+      "type": "tv",
+      "tmdbPath": "/tv/1437-firefly",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg"
+    }
+  ]
+}
