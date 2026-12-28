@@ -2207,19 +2207,28 @@ function resetFilters() {
 }
 
 document.addEventListener('click', function(e) {
-  const card = e.target.closest('.card');
   const closeBtn = e.target.closest('.close-detail');
   const tmdbLink = e.target.closest('.tmdb-link');
   
+  // Handle close button
   if (closeBtn) {
     closeBtn.closest('.card-details').style.display = 'none';
     document.body.style.overflow = '';
     return;
   }
   
+  // Let TMDB links work normally
   if (tmdbLink) return;
   
-  if (card) {
+  // If clicking inside an open detail panel, ignore (don't toggle)
+  const detailPanel = e.target.closest('.card-details');
+  if (detailPanel && detailPanel.style.display === 'block') {
+    return;
+  }
+  
+  // Find the card that was clicked (but not if it's inside a detail panel)
+  const card = e.target.closest('.card');
+  if (card && !e.target.closest('.card-details')) {
     const details = card.querySelector('.card-details');
     if (details && details.style.display === 'none') {
       details.style.display = 'block';
