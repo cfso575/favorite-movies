@@ -172,7 +172,7 @@ def refresh_actor(slug, actor_data, token):
         print(f"! No tmdb_id for {slug}, skipping")
         return False
     
-    print(f"\n{'=' * 60}")
+    print("\n" + "=" * 60)
     print(f"Refreshing: {person.get('name', slug)} (TMDb ID: {tmdb_id})")
     print(f"{'=' * 60}")
     
@@ -274,7 +274,7 @@ def update_actor_index():
     
     with open(actors_file, 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
-    print(f"\n✓ Updated data/actors.json")
+    print("\n✓ Updated data/actors.json")
 
 
 def main():
@@ -316,7 +316,7 @@ def main():
     
     update_actor_index()
     
-    print(f"\n{'=' * 60}")
+    print("\n" + "=" * 60)
     print(f"Done! Refreshed {refreshed}/{len(targets)} actors")
     print(f"{'=' * 60}")
 
