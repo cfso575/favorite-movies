@@ -3,6 +3,7 @@ name: Refresh Actor Data
 on:
   workflow_dispatch:
   schedule:
+    # Daily at 06:00 UTC (14:00 CST)
     - cron: '0 6 * * *'
 
 permissions:
@@ -11,7 +12,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -21,12 +22,9 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Playwright
-        run: |
-          pip install playwright
-          playwright install chromium --with-deps
-
-      - name: Refresh actor data from TMDb (browser-based)
+      - name: Refresh actor data from TMDb API
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
         run: python3 refresh_data.py
 
       - name: Regenerate actor pages
