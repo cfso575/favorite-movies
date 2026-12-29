@@ -155,7 +155,7 @@ def build_entry(credit, media_type, detail, token):
         'title': f"{title} ({year})" if year else title,
         'role': role,
         'type': media_type,
-        'tmdbPath': f"/{'movie' if media_type == 'movie' else 'tv'}/{credit['id']}-{title.lower().replace(' ', '-').replace(':', '').replace('\'', '')[:40]}",
+        'tmdbPath': f"/{'movie' if media_type == 'movie' else 'tv'}/{credit['id']}-{(title.lower().replace(' ', '-').replace(':', '').replace(chr(39), ''))[:40]}",
         'poster': detail.get('poster', ''),
         'backdrop': detail.get('backdrop', ''),
         'overview': detail.get('overview', ''),
