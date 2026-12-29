@@ -22,7 +22,9 @@
       "genres": [
         "Action",
         "Drama"
-      ]
+      ],
+      "status": "In Production",
+      "released": false
     },
     {
       "year": 2027,
@@ -38,7 +40,9 @@
         "Drama",
         "War",
         "History"
-      ]
+      ],
+      "status": "Post Production",
+      "released": false
     },
     {
       "title": "Verity (2026)",
@@ -53,7 +57,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/1283515-verity"
+      "tmdbPath": "/movie/1283515-verity",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The End of Oak Street (2026)",
@@ -69,7 +75,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/1101383-the-end-of-oak-street"
+      "tmdbPath": "/movie/1101383-the-end-of-oak-street",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Odyssey (2026)",
@@ -85,7 +93,9 @@
         "Fantasy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/1368337-the-odyssey"
+      "tmdbPath": "/movie/1368337-the-odyssey",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Devil Wears Prada 2 (2026)",
@@ -100,7 +110,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/1314481-the-devil-wears-prada-2"
+      "tmdbPath": "/movie/1314481-the-devil-wears-prada-2",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Mother Mary (2026)",
@@ -116,7 +128,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/1102883-mother-mary"
+      "tmdbPath": "/movie/1102883-mother-mary",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2026,
@@ -130,7 +144,9 @@
       "overview": "Get ready for couture, cameras, and cast moments as Disney+ and Hulu livestream the The Devil Wears Prada 2 world premiere from New York City’s Lincoln Center. Streaming live to subscribers worldwide, the event offers a rare, front‑row view as it unfolds in America’s fashion capital. From red carpet arrivals to behind‑the‑scenes interviews, it’s an inside look at one of the most glamorous nights of the year, and the perfect kickoff to the film’s theatrical debut.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2026,
@@ -144,7 +160,9 @@
       "overview": "Go behind the scenes of Christopher Nolan's mythic action epic, The Odyssey. This special documentary explores the monumental undertaking of adapting Homer’s foundational saga for the big screen, charting a grueling 91-day principal photography schedule across six countries. From the revolutionary use of brand-new IMAX film technology to the massive coordination of over 5,300 custom-designed costumes, discover how a star-studded cast led by Matt Damon, Tom Holland, and Anne Hathaway brought the dangerous, timeless world of ancient Greek gods and monsters to life.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Idea of You (2024)",
@@ -160,7 +178,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/843527-the-idea-of-you"
+      "tmdbPath": "/movie/843527-the-idea-of-you",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Mothers' Instinct (2024)",
@@ -175,7 +195,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/758679-mothers-instinct"
+      "tmdbPath": "/movie/758679-mothers-instinct",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Eileen (2023)",
@@ -190,7 +212,9 @@
         "Crime"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/664341-eileen"
+      "tmdbPath": "/movie/664341-eileen",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "She Came to Me (2023)",
@@ -206,7 +230,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/503417-she-came-to-me"
+      "tmdbPath": "/movie/503417-she-came-to-me",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Armageddon Time (2022)",
@@ -220,7 +246,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/615952-armageddon-time"
+      "tmdbPath": "/movie/615952-armageddon-time",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Locked Down (2021)",
@@ -236,7 +264,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/741228-locked-down"
+      "tmdbPath": "/movie/741228-locked-down",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2021,
@@ -250,7 +280,9 @@
       "overview": "A documentary about the history of Catwoman from DC.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Roald Dahl's The Witches (2020)",
@@ -266,7 +298,9 @@
         "Family"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/531219-roald-dahl-s-the-witches"
+      "tmdbPath": "/movie/531219-roald-dahl-s-the-witches",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Last Thing He Wanted (2020)",
@@ -281,7 +315,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/505225-the-last-thing-he-wanted"
+      "tmdbPath": "/movie/505225-the-last-thing-he-wanted",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2020,
@@ -296,7 +332,9 @@
       "genres": [
         "Documentary",
         "TV Movie"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Dark Waters (2019)",
@@ -311,7 +349,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/552178-dark-waters"
+      "tmdbPath": "/movie/552178-dark-waters",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Hustle (2019)",
@@ -326,7 +366,9 @@
         "Crime"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/449562-the-hustle"
+      "tmdbPath": "/movie/449562-the-hustle",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Serenity (2019)",
@@ -342,7 +384,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/452832-serenity"
+      "tmdbPath": "/movie/452832-serenity",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2019,
@@ -357,7 +401,9 @@
       "genres": [
         "Documentary",
         "Drama"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Ocean's Eight (2018)",
@@ -373,7 +419,9 @@
         "Action"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/402900-ocean-s-eight"
+      "tmdbPath": "/movie/402900-ocean-s-eight",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2018,
@@ -387,7 +435,9 @@
       "overview": "Director Gary Ross and participants from the previous extras discuss the challenge of casting a film where group chemistry is even more important than the individual performances.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Colossal (2017)",
@@ -403,7 +453,9 @@
         "Science Fiction"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/339967-colossal"
+      "tmdbPath": "/movie/339967-colossal",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2017,
@@ -418,7 +470,9 @@
       "genres": [
         "Music",
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Alice Through the Looking Glass (2016)",
@@ -434,7 +488,9 @@
         "Fantasy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/241259-alice-through-the-looking-glass"
+      "tmdbPath": "/movie/241259-alice-through-the-looking-glass",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Intern (2015)",
@@ -448,7 +504,9 @@
         "Comedy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/257211-the-intern"
+      "tmdbPath": "/movie/257211-the-intern",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2015,
@@ -462,7 +520,9 @@
       "overview": "Cast and crew of Christopher Nolan's \"Interstellar\" discuss project origins, the film's imagery, ambitions, incorporating IMAX footage, the human element within the film, arm shooting locations outside of Calgary, the set construction and design, working with real corn, mechanical characters, including backstory, design, the blend of practical and digital effects in bringing them to life, the differences in the characters, the human performances behind the characters, the creative process behind the film's music, Icelandic locations, vehicle interiors, the processes of simulating the absence of gravity, the crucial end-film visuals and influence and inspiration for future generations",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Interstellar (2014)",
@@ -478,7 +538,9 @@
         "Science Fiction"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/157336-interstellar"
+      "tmdbPath": "/movie/157336-interstellar",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Don Peyote (2014)",
@@ -492,7 +554,9 @@
         "Comedy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/249169-don-peyote"
+      "tmdbPath": "/movie/249169-don-peyote",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Rio 2 (2014)",
@@ -509,7 +573,9 @@
         "Family"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/172385-rio-2"
+      "tmdbPath": "/movie/172385-rio-2",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Song One (2014)",
@@ -525,7 +591,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/244783-song-one"
+      "tmdbPath": "/movie/244783-song-one",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2014,
@@ -540,7 +608,9 @@
       "genres": [
         "Documentary",
         "TV Movie"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Don Jon (2013)",
@@ -556,7 +626,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/138697-don-jon"
+      "tmdbPath": "/movie/138697-don-jon",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2013,
@@ -570,7 +642,9 @@
       "overview": "Nine filmmakers each profile a young girl from a different part of the world to weave a global tapestry of youth in the 21st century.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2013,
@@ -584,7 +658,9 @@
       "overview": "From Victor Hugo`s classic French novel of the nineteenth century to Tom Hooper`s award winning blockbuster, Les Misérables has undergone one of the most successful transitions from book to stage to screen. In this new documentary, the scintillating journey of Hugo`s universal story is traced from book to stage to screen with contributions from those who have starred in and helped to create the entertainment phenomenon which has captured a place in everyone`s hearts. Helmed by entertainment and celebrity journalist Neil Sean, this insightful documentary traces the events of the Paris insurrection in 1832 and features excerpts from the restored 1978 Les Misérables lm starring Anthony Perkins alongside interviews with Frances Ruffelle, Hugh Jackman, Nick Jonas, Tom Hooper, Alfie Boe, Amanda Seyfried, Sir Cameron Mackintosh and Anne Hathaway.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2013,
@@ -598,7 +674,9 @@
       "overview": "Revisits President John F. Kennedy's presidential legacy through 21 of the more than 800,000 condolence letters written to Jackie Kennedy after JFK's assassination. Based on a book by Ellen Fitzpatrick",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Les Misérables (2012)",
@@ -613,7 +691,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/82695-les-miserables"
+      "tmdbPath": "/movie/82695-les-miserables",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Dark Knight Rises (2012)",
@@ -629,7 +709,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/49026-the-dark-knight-rises"
+      "tmdbPath": "/movie/49026-the-dark-knight-rises",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2012,
@@ -643,7 +725,9 @@
       "overview": "A comprehensive look into how Director Christopher Nolan and his production team made \"The Dark Knight Rises\" the epic conclusion to the Dark Knight legend. These cover stunts and action, production/vehicle design, various effects, photography and shooting IMAX, sets and locations, sound design and music, story/character areas, cast and performances, and some general thoughts about the series.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2012,
@@ -655,7 +739,9 @@
       "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/fuzOmKjYWEWvw0n064lUwlhKcan.jpg",
       "backdrop": "https://media.themoviedb.org/t/p/w780/xDpTUrScoeKPS0g97M71aIMjDCH.jpg",
       "overview": "Ingénues, icons, action heroes, divas and the world's next great comedy star: 13 actresses who gave the dreamiest performances of 2012.",
-      "genres": []
+      "genres": [],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Rio (2011)",
@@ -672,7 +758,9 @@
         "Family"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/46195-rio"
+      "tmdbPath": "/movie/46195-rio",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "One Day (2011)",
@@ -687,7 +775,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/51828-one-day"
+      "tmdbPath": "/movie/51828-one-day",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Love & Other Drugs (2010)",
@@ -703,7 +793,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/43347-love-other-drugs"
+      "tmdbPath": "/movie/43347-love-other-drugs",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Alice in Wonderland (2010)",
@@ -719,7 +811,9 @@
         "Adventure"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/12155-alice-in-wonderland"
+      "tmdbPath": "/movie/12155-alice-in-wonderland",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Valentine's Day (2010)",
@@ -734,7 +828,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/32856-valentine-s-day"
+      "tmdbPath": "/movie/32856-valentine-s-day",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2010,
@@ -752,7 +848,9 @@
         "Science Fiction",
         "TV Movie",
         "Action"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2010,
@@ -767,7 +865,9 @@
       "genres": [
         "Documentary",
         "Fantasy"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2010,
@@ -782,7 +882,9 @@
       "genres": [
         "Documentary",
         "Fantasy"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Bride Wars (2009)",
@@ -797,7 +899,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/10521-bride-wars"
+      "tmdbPath": "/movie/10521-bride-wars",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2009,
@@ -811,7 +915,9 @@
       "overview": "An in-depth look at the Democratic and Republican national conventions held during the 2008 U.S. Presidential election year.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Rachel Getting Married (2008)",
@@ -825,7 +931,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/14976-rachel-getting-married"
+      "tmdbPath": "/movie/14976-rachel-getting-married",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Passengers (2008)",
@@ -842,7 +950,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/13944-passengers"
+      "tmdbPath": "/movie/13944-passengers",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Get Smart (2008)",
@@ -858,7 +968,9 @@
         "Thriller"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/11665-get-smart"
+      "tmdbPath": "/movie/11665-get-smart",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2008,
@@ -873,7 +985,9 @@
       "genres": [
         "Action",
         "Comedy"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2008,
@@ -887,7 +1001,9 @@
       "overview": "Film which travels inside the singular world of one of Italy's most famous fashion designers, Valentino Garavani, documenting the colourful and dramatic closing act of his celebrated career and capturing the end of an era in global fashion.  However, at the heart of the film is a love story - the unique relationship between Valentino and his business partner and companion of 50 years, Giancarlo Giammetti. Capturing intimate moments in the lives of two of Italy's richest and most famous men, the film lifts the curtain on the final act of a nearly 50-year reign at the top of the glamorous and fiercely competitive world of fashion. (Storyville)",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Becoming Jane (2007)",
@@ -902,7 +1018,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/2977-becoming-jane"
+      "tmdbPath": "/movie/2977-becoming-jane",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2007,
@@ -916,7 +1034,9 @@
       "overview": "The film takes a look at the daily lives of people in more than two dozen countries around the world during the course of a week. In the film, celebrity friends of Jolie visit orphanages, refugee camps and other areas of concern in an effort to raise awareness and encourage cultural understanding. It is an experimental documentary that seeks to capture both the diversity of life around the globe and the similarities of the human spirit by filming in many places in the world at precisely the same moment.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2007,
@@ -933,7 +1053,9 @@
         "TV Movie",
         "Fantasy",
         "Comedy"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Devil Wears Prada (2006)",
@@ -948,7 +1070,9 @@
         "Comedy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/350-the-devil-wears-prada"
+      "tmdbPath": "/movie/350-the-devil-wears-prada",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2006,
@@ -962,7 +1086,9 @@
       "overview": "Behind the scenes look at the making of The Devil Wears Prada.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Hoodwinked! (2005)",
@@ -980,7 +1106,9 @@
         "Mystery"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/10982-hoodwinked"
+      "tmdbPath": "/movie/10982-hoodwinked",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Brokeback Mountain (2005)",
@@ -995,7 +1123,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/142-brokeback-mountain"
+      "tmdbPath": "/movie/142-brokeback-mountain",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Havoc (2005)",
@@ -1010,7 +1140,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/14695-havoc"
+      "tmdbPath": "/movie/14695-havoc",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Princess Diaries 2: Royal Engagement (2004)",
@@ -1027,7 +1159,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/11130-the-princess-diaries-2-royal-engagement"
+      "tmdbPath": "/movie/11130-the-princess-diaries-2-royal-engagement",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Ella Enchanted (2004)",
@@ -1043,7 +1177,9 @@
         "Comedy"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/14442-ella-enchanted"
+      "tmdbPath": "/movie/14442-ella-enchanted",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2004,
@@ -1057,7 +1193,9 @@
       "overview": "A limited edition behind the scenes special discussing Ella Enchanted with Anne Hathaway and Hugh Dancy.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2004,
@@ -1071,7 +1209,9 @@
       "overview": "A behind-the-scenes look at the making of Garry Marshall's film, \"The Princess Diaries 2: Royal Engagement\".",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Nicholas Nickleby (2002)",
@@ -1086,7 +1226,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/29339-nicholas-nickleby"
+      "tmdbPath": "/movie/29339-nicholas-nickleby",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Princess Diaries (2001)",
@@ -1102,7 +1244,9 @@
         "Romance"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/9880-the-princess-diaries"
+      "tmdbPath": "/movie/9880-the-princess-diaries",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Other Side of Heaven (2001)",
@@ -1117,7 +1261,9 @@
         "Drama"
       ],
       "type": "movie",
-      "tmdbPath": "/movie/16651-the-other-side-of-heaven"
+      "tmdbPath": "/movie/16651-the-other-side-of-heaven",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2001,
@@ -1131,7 +1277,9 @@
       "overview": "A behind the scenes look at the making of the classic film, featuring royal interviews with both cast and crew.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "year": null,
@@ -1147,7 +1295,9 @@
         "Action",
         "Comedy",
         "Mystery"
-      ]
+      ],
+      "status": "Canceled",
+      "released": false
     },
     {
       "year": null,
@@ -1162,7 +1312,9 @@
       "genres": [
         "Mystery",
         "Science Fiction"
-      ]
+      ],
+      "status": "Rumored",
+      "released": false
     },
     {
       "year": null,
@@ -1178,7 +1330,9 @@
         "Comedy",
         "Family",
         "Drama"
-      ]
+      ],
+      "status": "Planned",
+      "released": false
     },
     {
       "year": null,
@@ -1190,7 +1344,9 @@
       "poster": "",
       "backdrop": "",
       "overview": "A mismatched partner of two undercover FBI agents with radically different styles is forced to pretend to cohabitate. Initially, they detest one another. By the end they learn to respect each other as the case winds to a close.",
-      "genres": []
+      "genres": [],
+      "status": "Canceled",
+      "released": false
     }
   ],
   "tvShows": [
@@ -1206,7 +1362,9 @@
         "Drama"
       ],
       "type": "tv",
-      "tmdbPath": "/tv/117821-wecrashed"
+      "tmdbPath": "/tv/117821-wecrashed",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "Solos (2021)",
@@ -1221,7 +1379,9 @@
         "Drama"
       ],
       "type": "tv",
-      "tmdbPath": "/tv/119279-solos"
+      "tmdbPath": "/tv/119279-solos",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "Modern Love (2019)",
@@ -1235,7 +1395,9 @@
         "Comedy"
       ],
       "type": "tv",
-      "tmdbPath": "/tv/91602-modern-love"
+      "tmdbPath": "/tv/91602-modern-love",
+      "status": "Ended",
+      "released": true
     },
     {
       "year": 2014,
@@ -1250,7 +1412,9 @@
       "genres": [
         "Talk",
         "Comedy"
-      ]
+      ],
+      "status": "Returning Series",
+      "released": true
     },
     {
       "year": 2014,
@@ -1265,7 +1429,9 @@
       "genres": [
         "Comedy",
         "Talk"
-      ]
+      ],
+      "status": "Returning Series",
+      "released": true
     },
     {
       "year": 2009,
@@ -1280,7 +1446,9 @@
       "genres": [
         "Talk",
         "Comedy"
-      ]
+      ],
+      "status": "Returning Series",
+      "released": true
     },
     {
       "year": 2003,
@@ -1295,7 +1463,9 @@
       "genres": [
         "Talk",
         "Comedy"
-      ]
+      ],
+      "status": "Returning Series",
+      "released": true
     },
     {
       "title": "Get Real (1999)",
@@ -1311,7 +1481,9 @@
         "Documentary"
       ],
       "type": "tv",
-      "tmdbPath": "/tv/3159-get-real"
+      "tmdbPath": "/tv/3159-get-real",
+      "status": "Ended",
+      "released": true
     },
     {
       "year": 1992,
@@ -1326,7 +1498,9 @@
       "genres": [
         "Talk",
         "Comedy"
-      ]
+      ],
+      "status": "Ended",
+      "released": true
     },
     {
       "year": 1975,
@@ -1341,7 +1515,9 @@
       "genres": [
         "Comedy",
         "News"
-      ]
+      ],
+      "status": "Returning Series",
+      "released": true
     }
   ]
 }

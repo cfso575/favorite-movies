@@ -42,6 +42,7 @@
   .card-poster img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
   .card:hover .card-poster img { transform: scale(1.05); }
   .badge { position: absolute; top: 8px; right: 8px; background: rgba(0,0,0,0.7); color: var(--accent); padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; backdrop-filter: blur(4px); }
+  .badge-unreleased { position: absolute; top: 8px; left: 8px; background: rgba(200,50,50,0.85); color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; backdrop-filter: blur(4px); }
   .card-body { padding: 12px 14px; }
   .card-title { font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .card-meta { color: var(--text-muted); font-size: 0.8rem; }
@@ -86,6 +87,8 @@
   <div class="stats">
     <span class="stat"><strong>32</strong> 部电影</span>
     <span class="stat"><strong>13</strong> 部电视剧</span>
+    <span class="stat"><strong>44</strong> 已发行</span>
+    <span class="stat"><strong>1</strong> 未发行</span>
     <span class="stat">更新于 <strong>2026-12-29</strong></span>
   </div>
 </header>
@@ -105,15 +108,21 @@
     <option value="movie">仅电影</option>
     <option value="tv">仅电视剧</option>
   </select>
+  <select id="releasedFilter" onchange="filterCards()">
+    <option value="">全部状态</option>
+    <option value="released">已发行</option>
+    <option value="unreleased">未发行</option>
+  </select>
   <button class="btn" onclick="resetFilters()">重置</button>
 </div>
 
 <div class="section-header"><h2>🎬 电影作品</h2></div>
 <div class="grid" id="movieGrid">
-    <div class="card" data-type="movie" data-year="2026" data-genres="Action,Fantasy,Science Fiction" data-path="/movie/454639-masters-of-the-universe">
+    <div class="card" data-type="movie" data-year="2026" data-genres="Action,Fantasy,Science Fiction" data-path="/movie/454639-masters-of-the-universe" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg" alt="Masters of the Universe" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Masters of the Universe</h3>
@@ -121,10 +130,11 @@
         <p class="card-role">饰 as The Sorceress</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2026" data-genres="Action,Comedy,Crime,Mystery" data-path="/movie/1168190-the-wrecking-crew">
+    <div class="card" data-type="movie" data-year="2026" data-genres="Action,Comedy,Crime,Mystery" data-path="/movie/1168190-the-wrecking-crew" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg" alt="The Wrecking Crew" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The Wrecking Crew</h3>
@@ -132,10 +142,11 @@
         <p class="card-role">饰 as Valentina</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2026" data-genres="Adventure,Thriller,Science Fiction" data-path="/movie/840464-greenland-2-migration">
+    <div class="card" data-type="movie" data-year="2026" data-genres="Adventure,Thriller,Science Fiction" data-path="/movie/840464-greenland-2-migration" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg" alt="Greenland 2: Migration" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Greenland 2: Migration</h3>
@@ -143,10 +154,11 @@
         <p class="card-role">饰 as Allison Garrity</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2026" data-genres="Documentary" data-path="/movie/1472844-everyone-is-lying-to-you-for-money">
+    <div class="card" data-type="movie" data-year="2026" data-genres="Documentary" data-path="/movie/1472844-everyone-is-lying-to-you-for-money" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg" alt="Everyone Is Lying to You for Money" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Everyone Is Lying to You for Money</h3>
@@ -154,10 +166,11 @@
         <p class="card-role">饰 as Self - Ben's Wife</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2024" data-genres="Action,Science Fiction,Thriller" data-path="/movie/1035048-elevation">
+    <div class="card" data-type="movie" data-year="2024" data-genres="Action,Science Fiction,Thriller" data-path="/movie/1035048-elevation" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg" alt="Elevation" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Elevation</h3>
@@ -165,10 +178,11 @@
         <p class="card-role">饰 as Nina</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2024" data-genres="Drama" data-path="/movie/1319968-millers-in-marriage">
+    <div class="card" data-type="movie" data-year="2024" data-genres="Drama" data-path="/movie/1319968-millers-in-marriage" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/z7UvGuQ8pSs0JJP3QYCAIsNzYXI.jpg" alt="Millers in Marriage" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Millers in Marriage</h3>
@@ -176,10 +190,11 @@
         <p class="card-role">饰 as Tina</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2024" data-genres="Action,Comedy,Science Fiction" data-path="/movie/533535-deadpool-wolverine">
+    <div class="card" data-type="movie" data-year="2024" data-genres="Action,Comedy,Science Fiction" data-path="/movie/533535-deadpool-wolverine" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" alt="Deadpool & Wolverine" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Deadpool & Wolverine</h3>
@@ -187,10 +202,11 @@
         <p class="card-role">饰 as Vanessa</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2023" data-genres="Action,Crime,Drama" data-path="/movie/945937-fast-charlie">
+    <div class="card" data-type="movie" data-year="2023" data-genres="Action,Crime,Drama" data-path="/movie/945937-fast-charlie" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg" alt="Fast Charlie" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Fast Charlie</h3>
@@ -198,10 +214,11 @@
         <p class="card-role">饰 as Marcie Kramer</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2022" data-genres="Action,Crime,Thriller" data-path="/movie/557946-last-looks">
+    <div class="card" data-type="movie" data-year="2022" data-genres="Action,Crime,Thriller" data-path="/movie/557946-last-looks" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/ud0XdA2xAghDR66j3I84DnNlC2g.jpg" alt="Last Looks" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Last Looks</h3>
@@ -209,10 +226,11 @@
         <p class="card-role">饰 as Lorena</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2021" data-genres="Romance,Drama,Comedy" data-path="/movie/633657-the-good-house">
+    <div class="card" data-type="movie" data-year="2021" data-genres="Romance,Drama,Comedy" data-path="/movie/633657-the-good-house" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg" alt="The Good House" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The Good House</h3>
@@ -220,10 +238,11 @@
         <p class="card-role">饰 as Rebecca McAllister</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2020" data-genres="Thriller,Action,Science Fiction" data-path="/movie/524047-greenland">
+    <div class="card" data-type="movie" data-year="2020" data-genres="Thriller,Action,Science Fiction" data-path="/movie/524047-greenland" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg" alt="Greenland" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Greenland</h3>
@@ -231,10 +250,11 @@
         <p class="card-role">饰 as Allison Garrity</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2019" data-genres="Animation,Horror" data-path="/movie/366171-to-your-last-death">
+    <div class="card" data-type="movie" data-year="2019" data-genres="Animation,Horror" data-path="/movie/366171-to-your-last-death" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/btV7OWc6IbjrwZiB75klmgi3CsY.jpg" alt="To Your Last Death" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">To Your Last Death</h3>
@@ -242,10 +262,11 @@
         <p class="card-role">饰 as Gamemaster (voice)</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2019" data-genres="Comedy,Drama,Romance" data-path="/movie/501989-ode-to-joy">
+    <div class="card" data-type="movie" data-year="2019" data-genres="Comedy,Drama,Romance" data-path="/movie/501989-ode-to-joy" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/tpYPids0rVYTrtEjKPeXWZNwBk3.jpg" alt="Ode to Joy" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Ode to Joy</h3>
@@ -253,10 +274,11 @@
         <p class="card-role">饰 as Francesca</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2019" data-genres="Documentary,Drama" data-path="/movie/544003-framing-john-delorean">
+    <div class="card" data-type="movie" data-year="2019" data-genres="Documentary,Drama" data-path="/movie/544003-framing-john-delorean" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg" alt="Framing John DeLorean" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Framing John DeLorean</h3>
@@ -264,10 +286,11 @@
         <p class="card-role">饰 as Cristina Ferrare</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2018" data-genres="Action,Comedy,Adventure" data-path="/movie/567604-once-upon-a-deadpool">
+    <div class="card" data-type="movie" data-year="2018" data-genres="Action,Comedy,Adventure" data-path="/movie/567604-once-upon-a-deadpool" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg" alt="Once Upon a Deadpool" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Once Upon a Deadpool</h3>
@@ -275,10 +298,11 @@
         <p class="card-role">饰 as Vanessa</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2018" data-genres="Animation,Family,Adventure" data-path="/movie/455842-elliot-the-littlest-reindeer">
+    <div class="card" data-type="movie" data-year="2018" data-genres="Animation,Family,Adventure" data-path="/movie/455842-elliot-the-littlest-reindeer" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/sYq809WTep01HO5oJR9o9VbEDJv.jpg" alt="Elliot: The Littlest Reindeer" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Elliot: The Littlest Reindeer</h3>
@@ -286,10 +310,11 @@
         <p class="card-role">饰 as Corkie (voice)</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2018" data-genres="Action,Comedy,Adventure" data-path="/movie/383498-deadpool-2">
+    <div class="card" data-type="movie" data-year="2018" data-genres="Action,Comedy,Adventure" data-path="/movie/383498-deadpool-2" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg" alt="Deadpool 2" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Deadpool 2</h3>
@@ -297,10 +322,11 @@
         <p class="card-role">饰 as Vanessa</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2016" data-genres="Action,Adventure,Comedy" data-path="/movie/293660-deadpool">
+    <div class="card" data-type="movie" data-year="2016" data-genres="Action,Adventure,Comedy" data-path="/movie/293660-deadpool" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/3E53WEZJqP6aM84D8CckXx4pIHw.jpg" alt="Deadpool" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Deadpool</h3>
@@ -308,10 +334,11 @@
         <p class="card-role">饰 as Vanessa</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2016" data-genres="Science Fiction,Action,Animation,Adventure,Crime" data-path="/movie/366924-batman-bad-blood">
+    <div class="card" data-type="movie" data-year="2016" data-genres="Science Fiction,Action,Animation,Adventure,Crime" data-path="/movie/366924-batman-bad-blood" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg" alt="Batman: Bad Blood" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Batman: Bad Blood</h3>
@@ -319,10 +346,11 @@
         <p class="card-role">饰 as Talia al Ghul (voice)</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2015" data-genres="Action,Comedy,Crime" data-path="/movie/238713-spy">
+    <div class="card" data-type="movie" data-year="2015" data-genres="Action,Comedy,Crime" data-path="/movie/238713-spy" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg" alt="Spy" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Spy</h3>
@@ -330,10 +358,11 @@
         <p class="card-role">饰 as Karen Walker</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2014" data-genres="Animation,Action,Adventure" data-path="/movie/251519-son-of-batman">
+    <div class="card" data-type="movie" data-year="2014" data-genres="Animation,Action,Adventure" data-path="/movie/251519-son-of-batman" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg" alt="Son of Batman" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Son of Batman</h3>
@@ -341,10 +370,11 @@
         <p class="card-role">饰 as Talia al Ghul (voice)</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2014" data-genres="Comedy" data-path="/movie/228028-back-in-the-day">
+    <div class="card" data-type="movie" data-year="2014" data-genres="Comedy" data-path="/movie/228028-back-in-the-day" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/ic42z1TNNQ8DdU9iN9juqKWhA18.jpg" alt="Back in the Day" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Back in the Day</h3>
@@ -352,10 +382,11 @@
         <p class="card-role">饰 as Lori</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2011" data-genres="Thriller,Mystery,TV Movie,Crime" data-path="/movie/137284-look-again">
+    <div class="card" data-type="movie" data-year="2011" data-genres="Thriller,Mystery,TV Movie,Crime" data-path="/movie/137284-look-again" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/eyvDgWlDiDEnreVItdv2xD8RkfM.jpg" alt="Look Again" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Look Again</h3>
@@ -363,10 +394,11 @@
         <p class="card-role">饰 as Allison Brown</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2009" data-genres="Crime,Drama,Mystery,Thriller" data-path="/movie/38850-stolen-lives">
+    <div class="card" data-type="movie" data-year="2009" data-genres="Crime,Drama,Mystery,Thriller" data-path="/movie/38850-stolen-lives" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/8DjMTNlipJjOVYewxKcWKvphp2i.jpg" alt="Stolen" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Stolen</h3>
@@ -374,10 +406,11 @@
         <p class="card-role">饰 as Rose Montgomery</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2008" data-genres="Drama,Romance,War" data-path="/movie/30302-death-in-love">
+    <div class="card" data-type="movie" data-year="2008" data-genres="Drama,Romance,War" data-path="/movie/30302-death-in-love" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/bhHslpe5QunkPS6CbWj3zrDRkY9.jpg" alt="Death in Love" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Death in Love</h3>
@@ -385,10 +418,11 @@
         <p class="card-role">饰 as Beautiful Woman</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2008" data-genres="Action,Adventure,Science Fiction,TV Movie" data-path="/movie/13001-stargate-the-ark-of-truth">
+    <div class="card" data-type="movie" data-year="2008" data-genres="Action,Adventure,Science Fiction,TV Movie" data-path="/movie/13001-stargate-the-ark-of-truth" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/kIqsCdZBmKYuPwaDnrFYzK1gqlM.jpg" alt="Stargate: The Ark of Truth" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Stargate: The Ark of Truth</h3>
@@ -396,10 +430,11 @@
         <p class="card-role">饰 as Adria</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2007" data-genres="Action,Adventure,Fantasy,TV Movie" data-path="/movie/23816-sands-of-oblivion">
+    <div class="card" data-type="movie" data-year="2007" data-genres="Action,Adventure,Fantasy,TV Movie" data-path="/movie/23816-sands-of-oblivion" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/xhleoNJeavnKo8fQMovGkzFfBrn.jpg" alt="Sands of Oblivion" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Sands of Oblivion</h3>
@@ -407,10 +442,11 @@
         <p class="card-role">饰 as Alice Carter</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2005" data-genres="Science Fiction,Action,Adventure,Thriller" data-path="/movie/16320-serenity">
+    <div class="card" data-type="movie" data-year="2005" data-genres="Science Fiction,Action,Adventure,Thriller" data-path="/movie/16320-serenity" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg" alt="Serenity" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Serenity</h3>
@@ -418,10 +454,11 @@
         <p class="card-role">饰 as Inara Serra</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2002" data-genres="Comedy,Drama" data-path="/movie/13441-roger-dodger">
+    <div class="card" data-type="movie" data-year="2002" data-genres="Comedy,Drama" data-path="/movie/13441-roger-dodger" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/cGfo8maMxoI1W9qA8KcYA7sw10s.jpg" alt="Roger Dodger" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Roger Dodger</h3>
@@ -429,10 +466,11 @@
         <p class="card-role">饰 as Girl in Bar</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2001" data-genres="Drama" data-path="/movie/292942-way-off-broadway">
+    <div class="card" data-type="movie" data-year="2001" data-genres="Drama" data-path="/movie/292942-way-off-broadway" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/8ZjA5xmjVQMoOh9RkCQUoplDJBm.jpg" alt="Way Off Broadway" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Way Off Broadway</h3>
@@ -440,10 +478,11 @@
         <p class="card-role">饰 as Rebecca</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="2001" data-genres="Comedy,Drama" data-path="/movie/61016-perfume">
+    <div class="card" data-type="movie" data-year="2001" data-genres="Comedy,Drama" data-path="/movie/61016-perfume" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg" alt="Perfume" loading="lazy">
         <span class="badge">电影</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Perfume</h3>
@@ -451,10 +490,11 @@
         <p class="card-role">饰 as Monica</p>
       </div>
     </div>
-    <div class="card" data-type="movie" data-year="待定" data-genres="Thriller" data-path="/movie/724779-tropico">
+    <div class="card" data-type="movie" data-year="待定" data-genres="Thriller" data-path="/movie/724779-tropico" data-released="false">
       <div class="card-poster">
         <img src="" alt="Tropico" loading="lazy">
         <span class="badge">电影</span>
+        <span class="badge-unreleased">未发行</span>
       </div>
       <div class="card-body">
         <h3 class="card-title">Tropico</h3>
@@ -466,10 +506,11 @@
 
 <div class="section-header"><h2>📺 电视剧作品</h2></div>
 <div class="grid" id="tvGrid">
-    <div class="card" data-type="tv" data-year="2025" data-genres="Drama,Crime" data-path="/tv/253391-sheriff-country">
+    <div class="card" data-type="tv" data-year="2025" data-genres="Drama,Crime" data-path="/tv/253391-sheriff-country" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg" alt="Sheriff Country" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Sheriff Country</h3>
@@ -477,10 +518,11 @@
         <p class="card-role">饰 31 episodes as Mickey Fox</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2024" data-genres="Drama,Crime" data-path="/tv/202297-fire-country">
+    <div class="card" data-type="tv" data-year="2024" data-genres="Drama,Crime" data-path="/tv/202297-fire-country" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg" alt="Fire Country" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Fire Country</h3>
@@ -488,10 +530,11 @@
         <p class="card-role">饰 7 episodes as Mickey Fox</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2022" data-genres="Crime,Drama" data-path="/tv/134375-the-endgame">
+    <div class="card" data-type="tv" data-year="2022" data-genres="Crime,Drama" data-path="/tv/134375-the-endgame" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg" alt="The Endgame" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The Endgame</h3>
@@ -499,10 +542,11 @@
         <p class="card-role">饰 10 episodes as Elena Federova</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2015" data-genres="Drama,Crime,Sci-Fi & Fantasy" data-path="/tv/60708-gotham">
+    <div class="card" data-type="tv" data-year="2015" data-genres="Drama,Crime,Sci-Fi & Fantasy" data-path="/tv/60708-gotham" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg" alt="Gotham" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Gotham</h3>
@@ -510,10 +554,11 @@
         <p class="card-role">饰 45 episodes as Leslie Thompkins 24 episodes as Dr. Leslie "Lee" Thompkins</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2014" data-genres="Drama,Sci-Fi & Fantasy" data-path="/tv/60735-the-flash">
+    <div class="card" data-type="tv" data-year="2014" data-genres="Drama,Sci-Fi & Fantasy" data-path="/tv/60735-the-flash" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/yZevl2vHQgmosfwUdVNzviIfaWS.jpg" alt="The Flash" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The Flash</h3>
@@ -521,10 +566,11 @@
         <p class="card-role">饰 31 episodes as Gideon (voice) (uncredited)</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2011" data-genres="Drama,War & Politics,Crime" data-path="/tv/1407-homeland">
+    <div class="card" data-type="tv" data-year="2011" data-genres="Drama,War & Politics,Crime" data-path="/tv/1407-homeland" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg" alt="Homeland" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Homeland</h3>
@@ -532,10 +578,11 @@
         <p class="card-role">饰 36 episodes as Jessica Brody</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2011" data-genres="Crime,Drama,Mystery" data-path="/tv/5920-the-mentalist">
+    <div class="card" data-type="tv" data-year="2011" data-genres="Crime,Drama,Mystery" data-path="/tv/5920-the-mentalist" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg" alt="The Mentalist" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The Mentalist</h3>
@@ -543,10 +590,11 @@
         <p class="card-role">饰 3 episodes as Erica Flynn</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2009" data-genres="Sci-Fi & Fantasy,Drama" data-path="/tv/21494-v">
+    <div class="card" data-type="tv" data-year="2009" data-genres="Sci-Fi & Fantasy,Drama" data-path="/tv/21494-v" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg" alt="V" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">V</h3>
@@ -554,10 +602,11 @@
         <p class="card-role">饰 22 episodes as Anna</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2007" data-genres="Drama" data-path="/tv/2756-heartland">
+    <div class="card" data-type="tv" data-year="2007" data-genres="Drama" data-path="/tv/2756-heartland" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/x9BA5GJyCzDrVf2Nkhi9Kf1fmcL.jpg" alt="Heartland" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Heartland</h3>
@@ -565,10 +614,11 @@
         <p class="card-role">饰 10 episodes as Jessica Kivala</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2006" data-genres="Sci-Fi & Fantasy,Action & Adventure" data-path="/tv/4629-stargate-sg-1">
+    <div class="card" data-type="tv" data-year="2006" data-genres="Sci-Fi & Fantasy,Action & Adventure" data-path="/tv/4629-stargate-sg-1" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg" alt="Stargate SG-1" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Stargate SG-1</h3>
@@ -576,10 +626,11 @@
         <p class="card-role">饰 5 episodes as Adria</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2006" data-genres="Drama" data-path="/tv/2673-the-o-c">
+    <div class="card" data-type="tv" data-year="2006" data-genres="Drama" data-path="/tv/2673-the-o-c" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg" alt="The O.C." loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">The O.C.</h3>
@@ -587,10 +638,11 @@
         <p class="card-role">饰 3 episodes as Maya Griffin</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2005" data-genres="Animation,Action & Adventure,Sci-Fi & Fantasy" data-path="/tv/84200-justice-league-unlimited">
+    <div class="card" data-type="tv" data-year="2005" data-genres="Animation,Action & Adventure,Sci-Fi & Fantasy" data-path="/tv/84200-justice-league-unlimited" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/vRRvCUREeqqnp3hHdqep83eQjdP.jpg" alt="Justice League Unlimited" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Justice League Unlimited</h3>
@@ -598,10 +650,11 @@
         <p class="card-role">饰 3 episodes as Black Canary (voice)</p>
       </div>
     </div>
-    <div class="card" data-type="tv" data-year="2002" data-genres="Drama,Action & Adventure,Sci-Fi & Fantasy" data-path="/tv/1437-firefly">
+    <div class="card" data-type="tv" data-year="2002" data-genres="Drama,Action & Adventure,Sci-Fi & Fantasy" data-path="/tv/1437-firefly" data-released="true">
       <div class="card-poster">
         <img src="https://media.themoviedb.org/t/p/w300_and_h450_face/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg" alt="Firefly" loading="lazy">
         <span class="badge">电视剧</span>
+        
       </div>
       <div class="card-body">
         <h3 class="card-title">Firefly</h3>

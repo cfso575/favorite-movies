@@ -47,6 +47,11 @@ def build_page(actor):
     tv_shows = actor['tvShows']
     last_updated = actor.get('lastUpdated', '')
 
+    # Count released/unreleased
+    all_works = movies + tv_shows
+    released_count = sum(1 for m in all_works if m.get('released', False))
+    unreleased_count = len(all_works) - released_count
+
     # Build card HTML for movies and tv
     def make_card(m, is_tv=False):
         title = m['title_en']
@@ -59,10 +64,14 @@ def build_page(actor):
         badge = '电视剧' if is_tv else '电影'
         type_class = 'tv' if is_tv else 'movie'
         path = m['tmdbPath']
-        return f'''    <div class="card" data-type="{type_class}" data-year="{year}" data-genres="{genres_attr}" data-path="{path}">
+        released = m.get('released', False)
+        released_attr = 'true' if released else 'false'
+        unreleased_badge = '' if released else '<span class="badge-unreleased">未发行</span>'
+        return f'''    <div class="card" data-type="{type_class}" data-year="{year}" data-genres="{genres_attr}" data-path="{path}" data-released="{released_attr}">
       <div class="card-poster">
         <img src="{poster}" alt="{title}" loading="lazy">
         <span class="badge">{badge}</span>
+        {unreleased_badge}
       </div>
       <div class="card-body">
         <h3 class="card-title">{title}</h3>
@@ -150,6 +159,7 @@ def build_page(actor):
   .card-poster img {{ width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }}
   .card:hover .card-poster img {{ transform: scale(1.05); }}
   .badge {{ position: absolute; top: 8px; right: 8px; background: rgba(0,0,0,0.7); color: var(--accent); padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; backdrop-filter: blur(4px); }}
+  .badge-unreleased {{ position: absolute; top: 8px; left: 8px; background: rgba(200,50,50,0.85); color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; backdrop-filter: blur(4px); }}
   .card-body {{ padding: 12px 14px; }}
   .card-title {{ font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
   .card-meta {{ color: var(--text-muted); font-size: 0.8rem; }}
@@ -194,6 +204,8 @@ def build_page(actor):
   <div class="stats">
     <span class="stat"><strong>{len(movies)}</strong> 部电影</span>
     <span class="stat"><strong>{len(tv_shows)}</strong> 部电视剧</span>
+    <span class="stat"><strong>{released_count}</strong> 已发行</span>
+    <span class="stat"><strong>{unreleased_count}</strong> 未发行</span>
     <span class="stat">更新于 <strong>{last_updated}</strong></span>
   </div>
 </header>
@@ -212,6 +224,11 @@ def build_page(actor):
     <option value="">全部作品</option>
     <option value="movie">仅电影</option>
     <option value="tv">仅电视剧</option>
+  </select>
+  <select id="releasedFilter" onchange="filterCards()">
+    <option value="">全部状态</option>
+    <option value="released">已发行</option>
+    <option value="unreleased">未发行</option>
   </select>
   <button class="btn" onclick="resetFilters()">重置</button>
 </div>

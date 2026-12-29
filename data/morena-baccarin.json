@@ -23,7 +23,9 @@
       "role": "as The Sorceress",
       "type": "movie",
       "tmdbPath": "/movie/454639-masters-of-the-universe",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Wrecking Crew (2026)",
@@ -40,7 +42,9 @@
       "role": "as Valentina",
       "type": "movie",
       "tmdbPath": "/movie/1168190-the-wrecking-crew",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Greenland 2: Migration (2026)",
@@ -56,7 +60,9 @@
       "role": "as Allison Garrity",
       "type": "movie",
       "tmdbPath": "/movie/840464-greenland-2-migration",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "year": 2026,
@@ -70,7 +76,9 @@
       "overview": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
       "genres": [
         "Documentary"
-      ]
+      ],
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Elevation (2024)",
@@ -86,7 +94,9 @@
       "role": "as Nina",
       "type": "movie",
       "tmdbPath": "/movie/1035048-elevation",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Millers in Marriage (2024)",
@@ -100,7 +110,9 @@
       "role": "as Tina",
       "type": "movie",
       "tmdbPath": "/movie/1319968-millers-in-marriage",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/z7UvGuQ8pSs0JJP3QYCAIsNzYXI.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/z7UvGuQ8pSs0JJP3QYCAIsNzYXI.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Deadpool & Wolverine (2024)",
@@ -116,7 +128,9 @@
       "role": "as Vanessa",
       "type": "movie",
       "tmdbPath": "/movie/533535-deadpool-wolverine",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Fast Charlie (2023)",
@@ -132,7 +146,9 @@
       "role": "as Marcie Kramer",
       "type": "movie",
       "tmdbPath": "/movie/945937-fast-charlie",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/w0rYX6dDvcz1ASO4MAKPviaAj2x.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Last Looks (2022)",
@@ -148,7 +164,9 @@
       "role": "as Lorena",
       "type": "movie",
       "tmdbPath": "/movie/557946-last-looks",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/ud0XdA2xAghDR66j3I84DnNlC2g.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ud0XdA2xAghDR66j3I84DnNlC2g.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "The Good House (2021)",
@@ -164,7 +182,9 @@
       "role": "as Rebecca McAllister",
       "type": "movie",
       "tmdbPath": "/movie/633657-the-good-house",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/a0tSiNq9Ze4ucWFU6oRPd4OEGJr.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Greenland (2020)",
@@ -180,7 +200,9 @@
       "role": "as Allison Garrity",
       "type": "movie",
       "tmdbPath": "/movie/524047-greenland",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "To Your Last Death (2019)",
@@ -195,7 +217,9 @@
       "role": "as Gamemaster (voice)",
       "type": "movie",
       "tmdbPath": "/movie/366171-to-your-last-death",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/btV7OWc6IbjrwZiB75klmgi3CsY.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/btV7OWc6IbjrwZiB75klmgi3CsY.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Ode to Joy (2019)",
@@ -211,7 +235,9 @@
       "role": "as Francesca",
       "type": "movie",
       "tmdbPath": "/movie/501989-ode-to-joy",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/tpYPids0rVYTrtEjKPeXWZNwBk3.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/tpYPids0rVYTrtEjKPeXWZNwBk3.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Framing John DeLorean (2019)",
@@ -226,7 +252,9 @@
       "role": "as Cristina Ferrare",
       "type": "movie",
       "tmdbPath": "/movie/544003-framing-john-delorean",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ubhG6cYdmjVwkI1chthFqwSbLFV.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Once Upon a Deadpool (2018)",
@@ -242,7 +270,9 @@
       "role": "as Vanessa",
       "type": "movie",
       "tmdbPath": "/movie/567604-once-upon-a-deadpool",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/w6Jk8BHohhoKBUcxGeSyDQGWGWc.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Elliot: The Littlest Reindeer (2018)",
@@ -258,7 +288,9 @@
       "role": "as Corkie (voice)",
       "type": "movie",
       "tmdbPath": "/movie/455842-elliot-the-littlest-reindeer",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/sYq809WTep01HO5oJR9o9VbEDJv.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/sYq809WTep01HO5oJR9o9VbEDJv.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Deadpool 2 (2018)",
@@ -274,7 +306,9 @@
       "role": "as Vanessa",
       "type": "movie",
       "tmdbPath": "/movie/383498-deadpool-2",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Deadpool (2016)",
@@ -290,7 +324,9 @@
       "role": "as Vanessa",
       "type": "movie",
       "tmdbPath": "/movie/293660-deadpool",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/3E53WEZJqP6aM84D8CckXx4pIHw.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Batman: Bad Blood (2016)",
@@ -308,7 +344,9 @@
       "role": "as Talia al Ghul (voice)",
       "type": "movie",
       "tmdbPath": "/movie/366924-batman-bad-blood",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Spy (2015)",
@@ -324,7 +362,9 @@
       "role": "as Karen Walker",
       "type": "movie",
       "tmdbPath": "/movie/238713-spy",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vPBmfMHxQvRRNGYD5S5ko2KnX56.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Son of Batman (2014)",
@@ -340,7 +380,9 @@
       "role": "as Talia al Ghul (voice)",
       "type": "movie",
       "tmdbPath": "/movie/251519-son-of-batman",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Back in the Day (2014)",
@@ -354,7 +396,9 @@
       "role": "as Lori",
       "type": "movie",
       "tmdbPath": "/movie/228028-back-in-the-day",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/ic42z1TNNQ8DdU9iN9juqKWhA18.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/ic42z1TNNQ8DdU9iN9juqKWhA18.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Look Again (2011)",
@@ -371,7 +415,9 @@
       "role": "as Allison Brown",
       "type": "movie",
       "tmdbPath": "/movie/137284-look-again",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/eyvDgWlDiDEnreVItdv2xD8RkfM.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/eyvDgWlDiDEnreVItdv2xD8RkfM.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Stolen (2009)",
@@ -388,7 +434,9 @@
       "role": "as Rose Montgomery",
       "type": "movie",
       "tmdbPath": "/movie/38850-stolen-lives",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/8DjMTNlipJjOVYewxKcWKvphp2i.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8DjMTNlipJjOVYewxKcWKvphp2i.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Death in Love (2008)",
@@ -404,7 +452,9 @@
       "role": "as Beautiful Woman",
       "type": "movie",
       "tmdbPath": "/movie/30302-death-in-love",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/bhHslpe5QunkPS6CbWj3zrDRkY9.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/bhHslpe5QunkPS6CbWj3zrDRkY9.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Stargate: The Ark of Truth (2008)",
@@ -421,7 +471,9 @@
       "role": "as Adria",
       "type": "movie",
       "tmdbPath": "/movie/13001-stargate-the-ark-of-truth",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/kIqsCdZBmKYuPwaDnrFYzK1gqlM.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/kIqsCdZBmKYuPwaDnrFYzK1gqlM.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Sands of Oblivion (2007)",
@@ -438,7 +490,9 @@
       "role": "as Alice Carter",
       "type": "movie",
       "tmdbPath": "/movie/23816-sands-of-oblivion",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/xhleoNJeavnKo8fQMovGkzFfBrn.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xhleoNJeavnKo8fQMovGkzFfBrn.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Serenity (2005)",
@@ -455,7 +509,9 @@
       "role": "as Inara Serra",
       "type": "movie",
       "tmdbPath": "/movie/16320-serenity",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/4sqUOaPFoP2W81mq1UYqZqf5WzA.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Roger Dodger (2002)",
@@ -470,7 +526,9 @@
       "role": "as Girl in Bar",
       "type": "movie",
       "tmdbPath": "/movie/13441-roger-dodger",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/cGfo8maMxoI1W9qA8KcYA7sw10s.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/cGfo8maMxoI1W9qA8KcYA7sw10s.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Way Off Broadway (2001)",
@@ -484,7 +542,9 @@
       "role": "as Rebecca",
       "type": "movie",
       "tmdbPath": "/movie/292942-way-off-broadway",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/8ZjA5xmjVQMoOh9RkCQUoplDJBm.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/8ZjA5xmjVQMoOh9RkCQUoplDJBm.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "title": "Perfume (2001)",
@@ -499,7 +559,9 @@
       "role": "as Monica",
       "type": "movie",
       "tmdbPath": "/movie/61016-perfume",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg",
+      "status": "Released",
+      "released": true
     },
     {
       "year": null,
@@ -513,7 +575,9 @@
       "overview": "Raymond is hired to spy on Mark, an American businessman, in a steamy coastal town in Northern Brazil. However, things get complicated when he falls simultaneously for Mark's wife, Lucia, and her identical twin sister, Lea.",
       "genres": [
         "Thriller"
-      ]
+      ],
+      "status": "Canceled",
+      "released": false
     }
   ],
   "tvShows": [
@@ -530,7 +594,9 @@
       "role": "31 episodes as Mickey Fox",
       "type": "tv",
       "tmdbPath": "/tv/253391-sheriff-country",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+      "status": "Returning Series",
+      "released": true
     },
     {
       "title": "Fire Country (2022)",
@@ -545,7 +611,9 @@
       "role": "7 episodes as Mickey Fox",
       "type": "tv",
       "tmdbPath": "/tv/202297-fire-country",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+      "status": "Returning Series",
+      "released": true
     },
     {
       "title": "The Endgame (2022)",
@@ -560,7 +628,9 @@
       "role": "10 episodes as Elena Federova",
       "type": "tv",
       "tmdbPath": "/tv/134375-the-endgame",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/qH0BuRkZmP6sdi8R6tvlvwdBxmo.jpg",
+      "status": "Canceled",
+      "released": true
     },
     {
       "title": "Gotham (2014)",
@@ -576,7 +646,9 @@
       "role": "45 episodes as Leslie Thompkins 24 episodes as Dr. Leslie \"Lee\" Thompkins",
       "type": "tv",
       "tmdbPath": "/tv/60708-gotham",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "The Flash (2014)",
@@ -591,7 +663,9 @@
       "role": "31 episodes as Gideon (voice) (uncredited)",
       "type": "tv",
       "tmdbPath": "/tv/60735-the-flash",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/yZevl2vHQgmosfwUdVNzviIfaWS.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "Homeland (2011)",
@@ -607,7 +681,9 @@
       "role": "36 episodes as Jessica Brody",
       "type": "tv",
       "tmdbPath": "/tv/1407-homeland",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/6GAvS2e6VIRsms9FpVt33PsCoEW.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "The Mentalist (2008)",
@@ -623,7 +699,9 @@
       "role": "3 episodes as Erica Flynn",
       "type": "tv",
       "tmdbPath": "/tv/5920-the-mentalist",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "V (2009)",
@@ -638,7 +716,9 @@
       "role": "22 episodes as Anna",
       "type": "tv",
       "tmdbPath": "/tv/21494-v",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/u8NNr2hv6qitXOVF2PvJDzQEaFu.jpg",
+      "status": "Canceled",
+      "released": true
     },
     {
       "title": "Heartland (2007)",
@@ -652,7 +732,9 @@
       "role": "10 episodes as Jessica Kivala",
       "type": "tv",
       "tmdbPath": "/tv/2756-heartland",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/x9BA5GJyCzDrVf2Nkhi9Kf1fmcL.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/x9BA5GJyCzDrVf2Nkhi9Kf1fmcL.jpg",
+      "status": "Canceled",
+      "released": true
     },
     {
       "title": "Stargate SG-1 (1997)",
@@ -667,7 +749,9 @@
       "role": "5 episodes as Adria",
       "type": "tv",
       "tmdbPath": "/tv/4629-stargate-sg-1",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "The O.C. (2003)",
@@ -681,7 +765,9 @@
       "role": "3 episodes as Maya Griffin",
       "type": "tv",
       "tmdbPath": "/tv/2673-the-o-c",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "Justice League Unlimited (2004)",
@@ -697,7 +783,9 @@
       "role": "3 episodes as Black Canary (voice)",
       "type": "tv",
       "tmdbPath": "/tv/84200-justice-league-unlimited",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/vRRvCUREeqqnp3hHdqep83eQjdP.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vRRvCUREeqqnp3hHdqep83eQjdP.jpg",
+      "status": "Ended",
+      "released": true
     },
     {
       "title": "Firefly (2002)",
@@ -713,7 +801,9 @@
       "role": "11 episodes as Inara Serra",
       "type": "tv",
       "tmdbPath": "/tv/1437-firefly",
-      "backdrop": "https://media.themoviedb.org/t/p/w780/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg"
+      "backdrop": "https://media.themoviedb.org/t/p/w780/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+      "status": "Canceled",
+      "released": true
     }
   ]
 }
