@@ -160,6 +160,8 @@ def build_entry(credit, media_type, detail, token):
         'backdrop': detail.get('backdrop', ''),
         'overview': detail.get('overview', ''),
         'genres': detail.get('genres', []),
+        'status': detail.get('status', ''),
+        'released': detail.get('released', False),
     }
     return entry
 
