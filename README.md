@@ -1,4 +1,4 @@
-# 演员作品集 | Favorite Movies
+# 喜爱的演员作品集 | Favorite Movies
 
 一个收藏演员电影/电视剧作品的静态网站。每个演员对应一个独立页面。
 
