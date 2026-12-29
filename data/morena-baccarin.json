@@ -59,6 +59,20 @@
       "backdrop": "https://media.themoviedb.org/t/p/w780/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg"
     },
     {
+      "year": 2026,
+      "title_en": "Everyone Is Lying to You for Money",
+      "title": "Everyone Is Lying to You for Money (2026)",
+      "role": "as Self - Ben's Wife",
+      "type": "movie",
+      "tmdbPath": "/movie/1472844-everyone-is-lying-to-you-for-money",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg",
+      "overview": "With any and all things crypto being pushed by celebrities, influencers, and politicians alike, actor-turned-author and director Ben McKenzie decides to investigate. Leveraging his celebrity status to gain access to eager prospectors, McKenzie finds himself unraveling the loosely regulated world of cryptocurrency. This skeptical but evenhanded take on the present and future of what we consider money gives a firsthand account of the chaotic financial frontier of our time.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
       "title": "Elevation (2024)",
       "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/3ABhnV3kAl8TILHJpSwAq6kdIbg.jpg",
       "overview": "Post-apocalyptic survivors find refuge in the Rocky Mountains to hide from giant, insect-like creatures that can't live above 8,000 feet. However, when one of them needs life-saving supplies, they risk it all to venture into the danger zone.",
@@ -486,6 +500,20 @@
       "type": "movie",
       "tmdbPath": "/movie/61016-perfume",
       "backdrop": "https://media.themoviedb.org/t/p/w780/nQFxZ0MuOrArMDYDgLId69rkEZR.jpg"
+    },
+    {
+      "year": null,
+      "title_en": "Tropico",
+      "title": "Tropico",
+      "role": "as Lucia / Lea",
+      "type": "movie",
+      "tmdbPath": "/movie/724779-tropico",
+      "poster": "",
+      "backdrop": "",
+      "overview": "Raymond is hired to spy on Mark, an American businessman, in a steamy coastal town in Northern Brazil. However, things get complicated when he falls simultaneously for Mark's wife, Lucia, and her identical twin sister, Lea.",
+      "genres": [
+        "Thriller"
+      ]
     }
   ],
   "tvShows": [

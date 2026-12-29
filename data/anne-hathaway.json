@@ -10,6 +10,37 @@
   "lastUpdated": "2026-12-29",
   "movies": [
     {
+      "year": 2028,
+      "title_en": "Days of Thunder 2",
+      "title": "Days of Thunder 2 (2028)",
+      "role": "",
+      "type": "movie",
+      "tmdbPath": "/movie/1736095-days-of-thunder-2",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/xVT7gq3tIhZXu4hAmTXLVRU4B01.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xVT7gq3tIhZXu4hAmTXLVRU4B01.jpg",
+      "overview": "The sequel to the 1990 film. Plot TBA.",
+      "genres": [
+        "Action",
+        "Drama"
+      ]
+    },
+    {
+      "year": 2027,
+      "title_en": "Alone at Dawn",
+      "title": "Alone at Dawn (2027)",
+      "role": "as Maj. Cora Alexander",
+      "type": "movie",
+      "tmdbPath": "/movie/1500229-alone-at-dawn",
+      "poster": "",
+      "backdrop": "",
+      "overview": "Following the true story of U.S. Air Force Combat Controller John Chapman and his fight to the death to save his fellow soldiers during the 2002 Battle of Takur Ghar in Afghanistan. Years later, an intelligence officer works to prove his valor, leading an investigation that would ultimately secure Chapman the Medal of Honor.",
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ]
+    },
+    {
       "title": "Verity (2026)",
       "title_en": "Verity",
       "year": 2026,
@@ -86,6 +117,34 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/1102883-mother-mary"
+    },
+    {
+      "year": 2026,
+      "title_en": "The Devil Wears Prada 2 Red Carpet World Premiere",
+      "title": "The Devil Wears Prada 2 Red Carpet World Premiere (2026)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/1673568-the-devil-wears-prada-2-red-carpet-world",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/grTJpqC5pfGfjWmrgBVvPHYMq5K.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/Af907x5h9W1wVis8XrSd7ynTWuy.jpg",
+      "overview": "Get ready for couture, cameras, and cast moments as Disney+ and Hulu livestream the The Devil Wears Prada 2 world premiere from New York City’s Lincoln Center. Streaming live to subscribers worldwide, the event offers a rare, front‑row view as it unfolds in America’s fashion capital. From red carpet arrivals to behind‑the‑scenes interviews, it’s an inside look at one of the most glamorous nights of the year, and the perfect kickoff to the film’s theatrical debut.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2026,
+      "title_en": "The Odyssey: The Making of an Epic",
+      "title": "The Odyssey: The Making of an Epic (2026)",
+      "role": "as Self - \"Penelope\"",
+      "type": "movie",
+      "tmdbPath": "/movie/1731494-the-odyssey-the-making-of-an-epic",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/nEWsCyE488tG85P8Cg3HbVbMvqQ.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/fXUxAL8w724dI9yT5UbwJuk29K9.jpg",
+      "overview": "Go behind the scenes of Christopher Nolan's mythic action epic, The Odyssey. This special documentary explores the monumental undertaking of adapting Homer’s foundational saga for the big screen, charting a grueling 91-day principal photography schedule across six countries. From the revolutionary use of brand-new IMAX film technology to the massive coordination of over 5,300 custom-designed costumes, discover how a star-studded cast led by Matt Damon, Tom Holland, and Anne Hathaway brought the dangerous, timeless world of ancient Greek gods and monsters to life.",
+      "genres": [
+        "Documentary"
+      ]
     },
     {
       "title": "The Idea of You (2024)",
@@ -180,6 +239,20 @@
       "tmdbPath": "/movie/741228-locked-down"
     },
     {
+      "year": 2021,
+      "title_en": "Catwoman: The Feline Femme Fatale",
+      "title": "Catwoman: The Feline Femme Fatale (2021)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/829707-catwoman-the-feline-femme-fatale",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/ord8gdBUFitBHccX1S5RpatulA7.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/iy0jjuuPFGoU8Jgrxm7wBL4Ekyj.jpg",
+      "overview": "A documentary about the history of Catwoman from DC.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
       "title": "Roald Dahl's The Witches (2020)",
       "title_en": "Roald Dahl's The Witches",
       "year": 2020,
@@ -209,6 +282,21 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/505225-the-last-thing-he-wanted"
+    },
+    {
+      "year": 2020,
+      "title_en": "The Happy Days of Garry Marshall",
+      "title": "The Happy Days of Garry Marshall (2020)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/705088-the-happy-days-of-garry-marshall",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/sKPAaxa4LYuIC59LzpnrPUklS7j.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/o5FCfPVjYiQzP2tgFmW5XJcViUa.jpg",
+      "overview": "In a heartfelt tribute to Hollywood legend Garry Marshall, his family and friends share their favorite memories of the creative genius behind some of the most memorable series in television history.",
+      "genres": [
+        "Documentary",
+        "TV Movie"
+      ]
     },
     {
       "title": "Dark Waters (2019)",
@@ -257,6 +345,21 @@
       "tmdbPath": "/movie/452832-serenity"
     },
     {
+      "year": 2019,
+      "title_en": "Dark Waters: The Cost of Being a Hero",
+      "title": "Dark Waters: The Cost of Being a Hero (2019)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/685234-dark-waters-the-cost-of-being-a-hero",
+      "poster": "",
+      "backdrop": "",
+      "overview": "This piece examines real-life Rob Bilott’s sacrifices to take down a powerful corporation and how a single individual can impact an entire community. Cast and filmmakers discuss the importance of telling this story and empowering whistle-blowers.",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ]
+    },
+    {
       "title": "Ocean's Eight (2018)",
       "title_en": "Ocean's Eight",
       "year": 2018,
@@ -273,6 +376,20 @@
       "tmdbPath": "/movie/402900-ocean-s-eight"
     },
     {
+      "year": 2018,
+      "title_en": "Ocean's Team 3.0",
+      "title": "Ocean's Team 3.0 (2018)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/1036013-oceans-team-3.0",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/50fABqkc1IInSqQcXmDjYPBoFTf.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/50fABqkc1IInSqQcXmDjYPBoFTf.jpg",
+      "overview": "Director Gary Ross and participants from the previous extras discuss the challenge of casting a film where group chemistry is even more important than the individual performances.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
       "title": "Colossal (2017)",
       "title_en": "Colossal",
       "year": 2017,
@@ -287,6 +404,21 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/339967-colossal"
+    },
+    {
+      "year": 2017,
+      "title_en": "Barbra: The Music ... The Mem'ries ... The Magic!",
+      "title": "Barbra: The Music ... The Mem'ries ... The Magic! (2017)",
+      "role": "as Self (archive footage)",
+      "type": "movie",
+      "tmdbPath": "/movie/485157-barbra-the-music-...-the-memries-...-the",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/5DyY92fWXrAoutY2vAatMnt2rPq.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/f4CRF9cVInfjdYpgVbMJG3naD7p.jpg",
+      "overview": "Iconic songstress Barbra Streisand culminates her 13-city tour in Miami with dazzling ballads, Broadway standards and stories from behind the scenes.",
+      "genres": [
+        "Music",
+        "Documentary"
+      ]
     },
     {
       "title": "Alice Through the Looking Glass (2016)",
@@ -317,6 +449,20 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/257211-the-intern"
+    },
+    {
+      "year": 2015,
+      "title_en": "Inside 'Interstellar'",
+      "title": "Inside 'Interstellar' (2015)",
+      "role": "as Self / Brand",
+      "type": "movie",
+      "tmdbPath": "/movie/529107-inside-interstellar",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/xWA7Bbo9VeahPcKCFYiC7NZXNoV.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/z7JUwll8F1BSVc8NjVGelW87mcU.jpg",
+      "overview": "Cast and crew of Christopher Nolan's \"Interstellar\" discuss project origins, the film's imagery, ambitions, incorporating IMAX footage, the human element within the film, arm shooting locations outside of Calgary, the set construction and design, working with real corn, mechanical characters, including backstory, design, the blend of practical and digital effects in bringing them to life, the differences in the characters, the human performances behind the characters, the creative process behind the film's music, Icelandic locations, vehicle interiors, the processes of simulating the absence of gravity, the crucial end-film visuals and influence and inspiration for future generations",
+      "genres": [
+        "Documentary"
+      ]
     },
     {
       "title": "Interstellar (2014)",
@@ -382,6 +528,21 @@
       "tmdbPath": "/movie/244783-song-one"
     },
     {
+      "year": 2014,
+      "title_en": "Interstellar: Nolan's Odyssey",
+      "title": "Interstellar: Nolan's Odyssey (2014)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/301959-interstellar-nolans-odyssey",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/i4PpBcuLvdcJwIf3hkcV9QDR1iH.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/i4PpBcuLvdcJwIf3hkcV9QDR1iH.jpg",
+      "overview": "A look behind the lens of Christopher Nolan's space epic.",
+      "genres": [
+        "Documentary",
+        "TV Movie"
+      ]
+    },
+    {
       "title": "Don Jon (2013)",
       "title_en": "Don Jon",
       "year": 2013,
@@ -396,6 +557,48 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/138697-don-jon"
+    },
+    {
+      "year": 2013,
+      "title_en": "Girl Rising",
+      "title": "Girl Rising (2013)",
+      "role": "as Narrator - Afghanistan (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/173205-girl-rising",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/5cmg2JYL0LPPdhibCGlfUUAMGCd.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/w8ZpnZDSOpQHxSgArO29vkwr54y.jpg",
+      "overview": "Nine filmmakers each profile a young girl from a different part of the world to weave a global tapestry of youth in the 21st century.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2013,
+      "title_en": "Les Misérables: The History of the World's Greatest Story",
+      "title": "Les Misérables: The History of the World's Greatest Story (2013)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/196241-les-misérables-the-history-of-the-worlds",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/eHYrgtxcE6DFJQrZScmVx42p1wI.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/sWvFdUzqPyLIm7IwsIB5Ea8T7RU.jpg",
+      "overview": "From Victor Hugo`s classic French novel of the nineteenth century to Tom Hooper`s award winning blockbuster, Les Misérables has undergone one of the most successful transitions from book to stage to screen. In this new documentary, the scintillating journey of Hugo`s universal story is traced from book to stage to screen with contributions from those who have starred in and helped to create the entertainment phenomenon which has captured a place in everyone`s hearts. Helmed by entertainment and celebrity journalist Neil Sean, this insightful documentary traces the events of the Paris insurrection in 1832 and features excerpts from the restored 1978 Les Misérables lm starring Anthony Perkins alongside interviews with Frances Ruffelle, Hugh Jackman, Nick Jonas, Tom Hooper, Alfie Boe, Amanda Seyfried, Sir Cameron Mackintosh and Anne Hathaway.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2013,
+      "title_en": "Letters to Jackie: Remembering President Kennedy",
+      "title": "Letters to Jackie: Remembering President Kennedy (2013)",
+      "role": "as Self - Letter Reader",
+      "type": "movie",
+      "tmdbPath": "/movie/224335-letters-to-jackie-remembering-president-",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/tXs57SFZfoivRYVMsQNaOxkQ1at.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/9ZjsWIunSLYPE0Bx9tK1d7meJaZ.jpg",
+      "overview": "Revisits President John F. Kennedy's presidential legacy through 21 of the more than 800,000 condolence letters written to Jackie Kennedy after JFK's assassination. Based on a book by Ellen Fitzpatrick",
+      "genres": [
+        "Documentary"
+      ]
     },
     {
       "title": "Les Misérables (2012)",
@@ -427,6 +630,32 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/49026-the-dark-knight-rises"
+    },
+    {
+      "year": 2012,
+      "title_en": "Ending the Knight",
+      "title": "Ending the Knight (2012)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/703363-ending-the-knight",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/8B5qQ1t9uw97a61oXnRV8u5Nmjf.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xogFZVEkGazbvx3NaZXK0SWauZi.jpg",
+      "overview": "A comprehensive look into how Director Christopher Nolan and his production team made \"The Dark Knight Rises\" the epic conclusion to the Dark Knight legend. These cover stunts and action, production/vehicle design, various effects, photography and shooting IMAX, sets and locations, sound design and music, story/character areas, cast and performances, and some general thoughts about the series.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2012,
+      "title_en": "Wide-Awake",
+      "title": "Wide-Awake (2012)",
+      "role": "as The Maid",
+      "type": "movie",
+      "tmdbPath": "/movie/524303-wide-awake",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/fuzOmKjYWEWvw0n064lUwlhKcan.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/xDpTUrScoeKPS0g97M71aIMjDCH.jpg",
+      "overview": "Ingénues, icons, action heroes, divas and the world's next great comedy star: 13 actresses who gave the dreamiest performances of 2012.",
+      "genres": []
     },
     {
       "title": "Rio (2011)",
@@ -508,6 +737,54 @@
       "tmdbPath": "/movie/32856-valentine-s-day"
     },
     {
+      "year": 2010,
+      "title_en": "Family Guy Presents: It's a Trap!",
+      "title": "Family Guy Presents: It's a Trap! (2010)",
+      "role": "as Hot Blonde (voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/278427-family-guy-presents-its-a-trap!",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/nGER5w4H3g2ujD8Zodxn0WXk1l4.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/jbYJbHBsCtcewKM68YIyIzjvdhP.jpg",
+      "overview": "With the Griffins stuck again at home during a blackout, Peter tells the story of “Star Wars Episode VI: Return of the Jedi.”",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Science Fiction",
+        "TV Movie",
+        "Action"
+      ]
+    },
+    {
+      "year": 2010,
+      "title_en": "Alice in Wonderland: Finding Alice",
+      "title": "Alice in Wonderland: Finding Alice (2010)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/683578-alice-in-wonderland-finding-alice",
+      "poster": "",
+      "backdrop": "",
+      "overview": "A look at Alice from Alice in Wonderland (2010)",
+      "genres": [
+        "Documentary",
+        "Fantasy"
+      ]
+    },
+    {
+      "year": 2010,
+      "title_en": "Alice in Wonderland: The Mad Hatter",
+      "title": "Alice in Wonderland: The Mad Hatter (2010)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/683579-alice-in-wonderland-the-mad-hatter",
+      "poster": "",
+      "backdrop": "",
+      "overview": "A look at The Mad Hatter from Alice in Wonderland (2010)",
+      "genres": [
+        "Documentary",
+        "Fantasy"
+      ]
+    },
+    {
       "title": "Bride Wars (2009)",
       "title_en": "Bride Wars",
       "year": 2009,
@@ -521,6 +798,20 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/10521-bride-wars"
+    },
+    {
+      "year": 2009,
+      "title_en": "PoliWood",
+      "title": "PoliWood (2009)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/56822-poliwood",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/GTiCRXPY9K8PY3gQChwOItixDS.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/olwhfqemuW8gWRZ7vqPO6bNBg63.jpg",
+      "overview": "An in-depth look at the Democratic and Republican national conventions held during the 2008 U.S. Presidential election year.",
+      "genres": [
+        "Documentary"
+      ]
     },
     {
       "title": "Rachel Getting Married (2008)",
@@ -570,6 +861,35 @@
       "tmdbPath": "/movie/11665-get-smart"
     },
     {
+      "year": 2008,
+      "title_en": "Get Smart's Bruce and Lloyd Out of Control",
+      "title": "Get Smart's Bruce and Lloyd Out of Control (2008)",
+      "role": "as Agent 99 (Uncredited)",
+      "type": "movie",
+      "tmdbPath": "/movie/15531-get-smarts-bruce-and-lloyd-out-of-contro",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/trazfJKPyhC6PVSFnzHmegYzw4i.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/fKhzA76gT3cl56XrQ5oSnFwZxJX.jpg",
+      "overview": "Bumbling R&D inventors Bruce and Lloyd get out of the lab and into the field as they search to locate their latest invention - which has somehow gone missing. When you're used to spending your day inventing the most cutting edge spy equipment known to man, adapting the stealth and guile needed to become a true secret agent doesn't come naturally. Unfortunately the invisibility cloak that the pair recently collaborated on has disappeared, and in order to ensure that it doesn't fall into the hands of KAOS they will have to master the skills of a true spy. But how exactly does one find an object that's invisible to begin with? As the search gets underway, these brainy inventors are given an eye-opening crash course in high-level espionage.",
+      "genres": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "year": 2008,
+      "title_en": "Valentino: The Last Emperor",
+      "title": "Valentino: The Last Emperor (2008)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/22774-valentino-the-last-emperor",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/aQP33BMBuRrDQwOTSdTVHvmOVnv.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/lwx7W2NBoRLZeBPHYzZd3Y1G3tp.jpg",
+      "overview": "Film which travels inside the singular world of one of Italy's most famous fashion designers, Valentino Garavani, documenting the colourful and dramatic closing act of his celebrated career and capturing the end of an era in global fashion.  However, at the heart of the film is a love story - the unique relationship between Valentino and his business partner and companion of 50 years, Giancarlo Giammetti. Capturing intimate moments in the lives of two of Italy's richest and most famous men, the film lifts the curtain on the final act of a nearly 50-year reign at the top of the glamorous and fiercely competitive world of fashion. (Storyville)",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
       "title": "Becoming Jane (2007)",
       "title_en": "Becoming Jane",
       "year": 2007,
@@ -585,6 +905,37 @@
       "tmdbPath": "/movie/2977-becoming-jane"
     },
     {
+      "year": 2007,
+      "title_en": "A Place in Time",
+      "title": "A Place in Time (2007)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/725409-a-place-in-time",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/jOmvPb4zEOOvDgTEXBcLwK5XOlm.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/jOmvPb4zEOOvDgTEXBcLwK5XOlm.jpg",
+      "overview": "The film takes a look at the daily lives of people in more than two dozen countries around the world during the course of a week. In the film, celebrity friends of Jolie visit orphanages, refugee camps and other areas of concern in an effort to raise awareness and encourage cultural understanding. It is an experimental documentary that seeks to capture both the diversity of life around the globe and the similarities of the human spirit by filming in many places in the world at precisely the same moment.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2007,
+      "title_en": "Elmo's Christmas Countdown",
+      "title": "Elmo's Christmas Countdown (2007)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/310524-elmos-christmas-countdown",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/c3IO54d3mbubQEMyvj0d35ioemt.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/dPUQNkqRCnOKItRGGQ3ucR0PI0u.jpg",
+      "overview": "There's a miracle on Sesame Street in this special holiday tale. Elmo, Abby Cadabby, and their new friend Stiller the Elf are going to count down to Christmas with the Christmas Counter-Downer. But all the counting boxes have gone missing and Christmas may never come again!",
+      "genres": [
+        "Family",
+        "TV Movie",
+        "Fantasy",
+        "Comedy"
+      ]
+    },
+    {
       "title": "The Devil Wears Prada (2006)",
       "title_en": "The Devil Wears Prada",
       "year": 2006,
@@ -598,6 +949,20 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/350-the-devil-wears-prada"
+    },
+    {
+      "year": 2006,
+      "title_en": "10 Most Excellent Things: The Devil Wears Prada",
+      "title": "10 Most Excellent Things: The Devil Wears Prada (2006)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/571496-10-most-excellent-things-the-devil-wears",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/rW25FpHazh3k6aYRacOHFZDyDYW.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/rW25FpHazh3k6aYRacOHFZDyDYW.jpg",
+      "overview": "Behind the scenes look at the making of The Devil Wears Prada.",
+      "genres": [
+        "Documentary"
+      ]
     },
     {
       "title": "Hoodwinked! (2005)",
@@ -681,6 +1046,34 @@
       "tmdbPath": "/movie/14442-ella-enchanted"
     },
     {
+      "year": 2004,
+      "title_en": "The Magical World of Ella Enchanted",
+      "title": "The Magical World of Ella Enchanted (2004)",
+      "role": "as Self / Ella",
+      "type": "movie",
+      "tmdbPath": "/movie/712201-the-magical-world-of-ella-enchanted",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/d8IzKLA5yVMKW0KvC84Y5XCZvbN.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/gaiVmTmblUI7tcFFknQO5q9KgmQ.jpg",
+      "overview": "A limited edition behind the scenes special discussing Ella Enchanted with Anne Hathaway and Hugh Dancy.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": 2004,
+      "title_en": "On the Set: The Princess Diaries 2 – Royal Engagement",
+      "title": "On the Set: The Princess Diaries 2 – Royal Engagement (2004)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/568604-on-the-set-the-princess-diaries-2-–-roya",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/3DtpyLPhHHsh7dUw5QjVB7uvHsN.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/3DtpyLPhHHsh7dUw5QjVB7uvHsN.jpg",
+      "overview": "A behind-the-scenes look at the making of Garry Marshall's film, \"The Princess Diaries 2: Royal Engagement\".",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
       "title": "Nicholas Nickleby (2002)",
       "title_en": "Nicholas Nickleby",
       "year": 2002,
@@ -725,6 +1118,79 @@
       ],
       "type": "movie",
       "tmdbPath": "/movie/16651-the-other-side-of-heaven"
+    },
+    {
+      "year": 2001,
+      "title_en": "A New Princess",
+      "title": "A New Princess (2001)",
+      "role": "as Self",
+      "type": "movie",
+      "tmdbPath": "/movie/752476-a-new-princess",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/shtD8R68Ivm6JD1F78sLaBUOdRf.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/shtD8R68Ivm6JD1F78sLaBUOdRf.jpg",
+      "overview": "A behind the scenes look at the making of the classic film, featuring royal interviews with both cast and crew.",
+      "genres": [
+        "Documentary"
+      ]
+    },
+    {
+      "year": null,
+      "title_en": "Seesaw Monster",
+      "title": "Seesaw Monster",
+      "role": "",
+      "type": "movie",
+      "tmdbPath": "/movie/1045911-seesaw-monster",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/lqjQkTj2qIJIAtlGhR8uVLeAbTJ.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/lqjQkTj2qIJIAtlGhR8uVLeAbTJ.jpg",
+      "overview": "",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Mystery"
+      ]
+    },
+    {
+      "year": null,
+      "title_en": "Yesteryear",
+      "title": "Yesteryear",
+      "role": "as Natalie",
+      "type": "movie",
+      "tmdbPath": "/movie/1323678-yesteryear",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/oiCgJRVwuja1yAv3ALR6vdK3hqT.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/oiCgJRVwuja1yAv3ALR6vdK3hqT.jpg",
+      "overview": "Natalie, a ranch-life influencer with millions of followers, has built a seemingly perfect life with her cowboy husband and children. But when she wakes up in 1805, pregnant and trapped in the life of a struggling farm wife, she must survive the harsh realities of rural life and find a way home.",
+      "genres": [
+        "Mystery",
+        "Science Fiction"
+      ]
+    },
+    {
+      "year": null,
+      "title_en": "The Princess Diaries 3",
+      "title": "The Princess Diaries 3",
+      "role": "as Mia Thermopolis",
+      "type": "movie",
+      "tmdbPath": "/movie/1077873-the-princess-diaries-3",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/mSV0iZxgPx9juCnVKT6QjcZy2rp.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/mSV0iZxgPx9juCnVKT6QjcZy2rp.jpg",
+      "overview": "The third installment of the franchise. Plot TBA.",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Drama"
+      ]
+    },
+    {
+      "year": null,
+      "title_en": "Untitled FBI Wedding Sting Film",
+      "title": "Untitled FBI Wedding Sting Film",
+      "role": "",
+      "type": "movie",
+      "tmdbPath": "/movie/1401726-untitled-fbi-wedding-sting-film",
+      "poster": "",
+      "backdrop": "",
+      "overview": "A mismatched partner of two undercover FBI agents with radically different styles is forced to pretend to cohabitate. Initially, they detest one another. By the end they learn to respect each other as the case winds to a close.",
+      "genres": []
     }
   ],
   "tvShows": [
@@ -772,6 +1238,66 @@
       "tmdbPath": "/tv/91602-modern-love"
     },
     {
+      "year": 2014,
+      "title_en": "Late Night with Seth Meyers",
+      "title": "Late Night with Seth Meyers (2014)",
+      "role": "5 episodes as Self - Guest",
+      "type": "tv",
+      "tmdbPath": "/tv/61818-late-night-with-seth-meyers",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+      "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ]
+    },
+    {
+      "year": 2014,
+      "title_en": "The Tonight Show Starring Jimmy Fallon",
+      "title": "The Tonight Show Starring Jimmy Fallon (2014)",
+      "role": "8 episodes as Self - Guest",
+      "type": "tv",
+      "tmdbPath": "/tv/59941-the-tonight-show-starring-jimmy-fallon",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+      "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
+      "genres": [
+        "Comedy",
+        "Talk"
+      ]
+    },
+    {
+      "year": 2009,
+      "title_en": "Watch What Happens Live with Andy Cohen",
+      "title": "Watch What Happens Live with Andy Cohen (2009)",
+      "role": "3 episodes as Self - Guest",
+      "type": "tv",
+      "tmdbPath": "/tv/22980-watch-what-happens-live-with-andy-cohen",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ]
+    },
+    {
+      "year": 2003,
+      "title_en": "Jimmy Kimmel Live!",
+      "title": "Jimmy Kimmel Live! (2003)",
+      "role": "3 episodes as Self - Guest",
+      "type": "tv",
+      "tmdbPath": "/tv/1489-jimmy-kimmel-live!",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
+      "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ]
+    },
+    {
       "title": "Get Real (1999)",
       "title_en": "Get Real",
       "year": 1999,
@@ -786,6 +1312,36 @@
       ],
       "type": "tv",
       "tmdbPath": "/tv/3159-get-real"
+    },
+    {
+      "year": 1992,
+      "title_en": "The Tonight Show with Jay Leno",
+      "title": "The Tonight Show with Jay Leno (1992)",
+      "role": "3 episodes",
+      "type": "tv",
+      "tmdbPath": "/tv/2518-the-tonight-show-with-jay-leno",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/xAFMZ3wFIEXTISryRZD94AAvWng.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/lWkfSWJstUFk7oqyo7MrMoXehoi.jpg",
+      "overview": "Jay Leno hosts some of the biggest celebrities in the world.",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ]
+    },
+    {
+      "year": 1975,
+      "title_en": "Saturday Night Live",
+      "title": "Saturday Night Live (1975)",
+      "role": "3 episodes as Self - Host",
+      "type": "tv",
+      "tmdbPath": "/tv/1667-saturday-night-live",
+      "poster": "https://media.themoviedb.org/t/p/w300_and_h450_face/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+      "backdrop": "https://media.themoviedb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg",
+      "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an opening monologue and performs in sketches with the cast, and features performances by a musical guest.",
+      "genres": [
+        "Comedy",
+        "News"
+      ]
     }
   ]
 }
