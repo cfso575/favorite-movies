@@ -7,7 +7,7 @@
     "bio": "Anne Jacqueline Hathaway，1982年11月12日出生于美国纽约布鲁克林，美国女演员、歌手。凭借《悲惨世界》中的芳汀一角获得第85届奥斯卡金像奖最佳女配角奖。",
     "profile": "https://media.themoviedb.org/t/p/w300_and_h450_face/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
   },
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "movies": [
     {
       "year": 2028,
@@ -1346,6 +1346,24 @@
       "overview": "A mismatched partner of two undercover FBI agents with radically different styles is forced to pretend to cohabitate. Initially, they detest one another. By the end they learn to respect each other as the case winds to a close.",
       "genres": [],
       "status": "Canceled",
+      "released": false
+    },
+    {
+      "year": null,
+      "title_en": "Paige Prater: Book of Memories",
+      "title": "Paige Prater: Book of Memories",
+      "role": "as Paige (singing voice)",
+      "type": "movie",
+      "tmdbPath": "/movie/1893019-paige-prater-book-of-memories",
+      "poster": "",
+      "backdrop": "",
+      "overview": "Paige discovers a land of memories. She discovers fairies, princess, mermaids, and hedgehoppers. But to do this, She needs to learn that memories are so special.",
+      "genres": [
+        "Family",
+        "Animation",
+        "TV Movie"
+      ],
+      "status": "",
       "released": false
     }
   ],
