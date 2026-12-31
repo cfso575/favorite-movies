@@ -7,7 +7,7 @@
     "bio": "Morena Baccarin（1979年6月2日出生）是一位巴西裔美国女演员，因在《萤火虫》中饰演 Inara Serra、在《星际之门：SG-1》中饰演 Adria、以及在《V》中饰演 Anna 而闻名。她还因在《死侍》系列中饰演 Vanessa 而广为人知。",
     "profile": "https://media.themoviedb.org/t/p/w300_and_h450_face/4gyHyg6FJ1oFczOm5pmMkdEEo2J.jpg"
   },
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "movies": [
     {
       "title": "Masters of the Universe (2026)",
@@ -577,6 +577,24 @@
         "Thriller"
       ],
       "status": "Canceled",
+      "released": false
+    },
+    {
+      "year": null,
+      "title_en": "Firefly: Serenity",
+      "title": "Firefly: Serenity",
+      "role": "as Inara Serra",
+      "type": "movie",
+      "tmdbPath": "/movie/1893717-firefly-serenity",
+      "poster": "",
+      "backdrop": "",
+      "overview": "Malcolm Reynolds is a veteran and the captain of Serenity. He and his crew are smuggling goods, but they need to pick up some passengers for extra money. However, not all the passengers are what they seem.  This was originally intended to be the pilot for Firefly as it was the first episode produced for the series, but later aired as the show's series finale.",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "TV Movie"
+      ],
+      "status": "",
       "released": false
     }
   ],
